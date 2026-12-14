@@ -2,11 +2,17 @@
 
 > **Live state** (last commit, CI on main, open PRs, recent merges, missions): `lab enter` at session start, or `now-block --print .` from this repo. This file keeps only what a command cannot tell you.
 
-Last refreshed: 2026-12-14. This is a repository snapshot, not live CI, release, or issue state.
+Notes below are hand-written: decisions in flight, why something is paused, what to read first.
+Last refreshed: 2026-12-14.
 
-## Direction (2026-12-14)
+## Direction
 
-The approved plan remains [Play-Nice, neat](../docs/decisions/2026-10-26-play-nice-neat.md), but its 2.2.0 work is present in this checkout: pack cards (#100), the site generator (#102), and the uv/pipx launcher (#101); the library version is 2.2.0. The 3.0.0 one-command milestone is not verified as started or complete here. (Commits `590f3b3`, `8945798`, `e3a8501`, `2c5a6e4`; `VERSION`.)
+The plan is [docs/decisions/2026-10-26-play-nice-neat.md](../docs/decisions/2026-10-26-play-nice-neat.md):
+2.1.0 tidy and self-running, 2.2.0 pack cards + site + uv install, 3.0.0 one
+command. Check its status line before starting milestone work. 2.1.0 and 2.2.0
+have shipped: v2.2.0 (2026-10-30) is the latest release, with pack cards (#100),
+the site (#102) and the uv/pipx launcher (#101). No 3.0.0 release exists yet
+(`gh release list`).
 
 ## Start here (cold session)
 
@@ -16,17 +22,32 @@ The approved plan remains [Play-Nice, neat](../docs/decisions/2026-10-26-play-ni
 
 ## Verify
 
-- `./tools/check.sh` is the repository's full check; its current result is
-  UNKNOWN in this snapshot.
+- `./tools/check.sh` must print `CHECK: PASS`; it runs what CI runs.
+- Cloud sessions get pytest, pytest-xdist and pyyaml from the SessionStart
+  hook (`.claude/hooks/session-start.sh`); elsewhere, `pip install` them.
 
 ## Generated files
 
 Never edit these by hand: `contracts.lock.json`, the version and status
 columns of `CONTRACT_INDEX.md`, the pack cards (`contracts/<pack>/README.md`),
-the `play-nice` block in `AGENTS.md`, `playnice-badge.svg`, and anything
-between `docsgen` markers. `docs/MAINTAINING.md` → "Generated files" names
-the command for each.
+the `play-nice` block in `AGENTS.md`,
+`playnice-badge.svg`, and anything between `docsgen` markers. The table in
+`docs/MAINTAINING.md` → "Generated files" names the command for each.
 
-## Open decisions (2026-12-14)
+## Open decisions
 
-The remaining timing and scope questions listed in the decision record (including when to cut 3.0.0) are unverified here. Live open PRs, issues, CI, release publication, and Pages deployment are UNKNOWN; use `lab enter` or `now-block --print .` for live state.
+Rylee decides; delete a line when it is settled. Settled on 2026-10-26 and
+merged: #87 to #91 (enforcement, bump, scanner hash, setup hook, contract
+wording and triggers, one default set, status words, shared helpers). The
+leftover branch `claude/release-v2.0.0-target` is gone (GitHub returned 404 for
+it on 2026-12-14).
+
+- **Plan questions** in docs/decisions/2026-10-26-play-nice-neat.md: how a
+  uv/pipx install finds the contracts, when to cut 3.0.0, milestone issues.
+  GitHub Pages is on: its source is GitHub Actions, and the site answered 200
+  on 2026-12-14.
+- **Small follow-ups seen in review, not yet asked:** `human`/`service` role
+  sets could include the four everyone basics; `playnice work` still prints
+  its own status words; `playnice check` reads only `.contracts/adoption.yaml`
+  (not `.project/contracts/`); `index --write` could also repair Title and
+  Purpose cells.
