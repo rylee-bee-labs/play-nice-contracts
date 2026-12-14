@@ -3,12 +3,16 @@
 > **Live state** (last commit, CI on main, open PRs, recent merges, missions): `lab enter` at session start, or `now-block --print .` from this repo. This file keeps only what a command cannot tell you.
 
 Notes below are hand-written: decisions in flight, why something is paused, what to read first.
+Last refreshed: 2026-12-14.
 
 ## Direction
 
 The plan is [docs/decisions/2026-10-26-play-nice-neat.md](../docs/decisions/2026-10-26-play-nice-neat.md):
 2.1.0 tidy and self-running, 2.2.0 pack cards + site + uv install, 3.0.0 one
-command. Check its status line before starting milestone work.
+command. Check its status line before starting milestone work. 2.1.0 and 2.2.0
+have shipped: v2.2.0 (2026-10-30) is the latest release, with pack cards (#100),
+the site (#102) and the uv/pipx launcher (#101). No 3.0.0 release exists yet
+(`gh release list`).
 
 ## Start here (cold session)
 
@@ -34,17 +38,15 @@ the `play-nice` block in `AGENTS.md`,
 
 Rylee decides; delete a line when it is settled. Settled on 2026-10-26 and
 merged: #87 to #91 (enforcement, bump, scanner hash, setup hook, contract
-wording and triggers, one default set, status words, shared helpers).
+wording and triggers, one default set, status words, shared helpers). The
+leftover branch `claude/release-v2.0.0-target` is gone (GitHub returned 404 for
+it on 2026-12-14).
 
-- **Leftover branch** `claude/release-v2.0.0-target` (points at `c7b1f71`)
-  can be deleted; this session cannot delete branches or push tags. Releases
-  themselves work: the workflow published v2.1.0 and v2.0.0 on 2026-10-27.
-  Its one failure that day (`HTTP 403` creating v2.0.0) came while a
-  v2.0.0 release was also being made by hand; it has not recurred.
-- **Plan questions** in docs/decisions/2026-10-26-play-nice-neat.md: GitHub
-  Pages (the site workflow publishes once Settings → Pages → Source is
-  "GitHub Actions"), how a uv/pipx install finds the contracts, when to cut
-  3.0.0, milestone issues.
+- **Plan questions** in docs/decisions/2026-10-26-play-nice-neat.md: when to
+  cut 3.0.0, milestone issues. (How a uv/pipx install finds the contracts was
+  settled when #101 merged on 2026-10-27: it fetches them.)
+  GitHub Pages is on: its source is GitHub Actions, and the site answered 200
+  on 2026-12-14.
 - **Small follow-ups seen in review, not yet asked:** `human`/`service` role
   sets could include the four everyone basics; `playnice work` still prints
   its own status words; `playnice check` reads only `.contracts/adoption.yaml`
