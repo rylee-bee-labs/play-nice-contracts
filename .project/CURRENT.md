@@ -42,8 +42,9 @@ wording and triggers, one default set, status words, shared helpers). The
 leftover branch `claude/release-v2.0.0-target` is gone (GitHub returned 404 for
 it on 2026-12-14).
 
-- **Plan questions** in docs/decisions/2026-10-26-play-nice-neat.md: how a
-  uv/pipx install finds the contracts, when to cut 3.0.0, milestone issues.
+- **Plan questions** in docs/decisions/2026-10-26-play-nice-neat.md: when to
+  cut 3.0.0, milestone issues. (How a uv/pipx install finds the contracts was
+  settled when #101 merged on 2026-10-27: it fetches them.)
   GitHub Pages is on: its source is GitHub Actions, and the site answered 200
   on 2026-12-14.
 - **Small follow-ups seen in review, not yet asked:** `human`/`service` role
