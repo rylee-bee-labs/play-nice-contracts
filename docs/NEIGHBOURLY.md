@@ -77,13 +77,20 @@ are respected, and touch, pointer and keyboard all work. Drafted as
 
 ### V. No Character Shall Be Deprived of Anatomically Reasonable Elbows
 
-**Means:** every body is drawn with care: joints that work, hands that hold, feet
-that land. Disabled bodies, limb differences and mobility aids are ordinary and
-recurring, never the exception and never the joke.
+**Means:** every body is drawn with care, and "reasonable" means true to the body
+the artist meant, not to a textbook. A character with a limb difference, a
+prosthesis or a wheelchair is drawn as that body: the parts it has move the way
+that body moves, an aid is part of how the character gets about, and nothing is
+quietly "corrected" toward a typical body. Disabled bodies, limb differences and
+mobility aids are ordinary and recurring, never the exception and never the joke.
+A deliberate style, such as big heads or noodle arms, keeps its own rules from
+picture to picture; that is a choice, not a mistake. What this article rules out
+is accident: an elbow bent backwards by mistake, a hand that cannot hold what it
+holds, feet that float where they should land. The bee on our motto badge has no
+visible legs and needs none.
 **Held by:** a project's own art rules, not this library. This article is about
 pictures, not software, so it stays here as a value and is enforced where the art
-is made. A deliberately stylised creature may be an art exception. A disabled
-character never is.
+is made.
 
 ### VI. Every Citizen Deserves a Reasonable Time to First Paint
 
