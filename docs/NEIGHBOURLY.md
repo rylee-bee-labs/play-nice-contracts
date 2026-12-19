@@ -156,16 +156,36 @@ explain" and 12; [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.m
 
 ### XII. The Door Swings Both Ways *(new)*
 
-**Means:** the person decides. No dark patterns, no guilt, no forced upgrade, and
-it costs what it said it would. The core works without paying, on an older device.
+**Means:** the person decides. No dark patterns, no guilt, and it costs what it
+said it would.
+
+- **The free core.** Each project names its core use, the main thing it is for,
+  in writing. That works with no payment, no card on file and no trial that runs
+  out, on the project's named reference phone (about five years old) and on slow
+  or metered data. It meets the accessibility floor on its own.
+- **Paid extras, on top.** Extras that help pay for the work are welcome. They sit
+  on top of the core, never inside it, and what they cost in money, devices or
+  data is said before anyone commits.
+- **No forced upgrade, no quiet exclusion.** An update never moves the core behind
+  a payment. Dropping an old device or browser is a recorded decision, told to the
+  people using it before it happens.
+- **Scope.** This covers what a person uses: sites, web apps, browser games, film
+  players and tools they install. The older-phone and data rules skip
+  command-line tools, and an API counts through the screen that calls it. It does
+  not promise that everything is free, and it does not cover what the project
+  itself pays for.
+
 **Held by:** [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules) 6;
 [human reliability](../contracts/people/HUMAN_RELIABILITY.md#rules) 6 "Never imply
 obligation" and 7; [themes](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules)
 9 "Preferences belong to the person"; [ownership](../contracts/everyone/OWNERSHIP_AND_PORTABILITY.md#rules) 9;
-[floor 6](../contracts/everyone/FLOOR.md#rules).
-**Gap:** *Affordability*: the core is free, works on a phone about five years old,
-and says its costs up front. Drafted as a new contract,
-[affordability](../contracts/people/AFFORDABILITY.md#rules).
+[friendly site](../contracts/sites/FRIENDLY_SITE.md#rules) 10 "No dark patterns"
+(sites); [floor 14](../contracts/everyone/FLOOR.md#rules) for the core's
+accessibility.
+**Gap:** *Affordability*. Drafted as a new contract,
+[affordability](../contracts/people/AFFORDABILITY.md#rules): 1 "The core is free
+to use", 2 "Works on an older phone", 3 "Light on data", 4 "No forced upgrade" and
+5 "Costs said up front". Its "Applies when" sets the scope above.
 
 ---
 
