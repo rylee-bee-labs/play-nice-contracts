@@ -17,7 +17,7 @@ show it. Nothing here is a new report: the pilot adds three rows to the offer re
 (Project Home decision 845) was "Portfolio front door + Spool", the recommended option. Alternatives not chosen:
 
 - Project Home and Epoch, the other option on the same card.
-- The story reader and Honeycomb, suggested by a reviewer.
+- The story reader and a private game prototype, suggested by a reviewer.
 
 **Site: the portfolio front door** (`portfolio`, branch `dev` at `5154d7bf`).
 - Why: it is public, so strangers arrive on phones and data plans nobody here chose.
