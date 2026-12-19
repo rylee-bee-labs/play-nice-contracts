@@ -5,7 +5,7 @@ version: 2.2.0
 status: canonical
 layer: people
 applies: [ui, web, sites, product, games, film players]
-triggers: [ui, frontend, web page, page, form, screen, button, menu, modal, dialog, navigation, keyboard, screen reader, contrast, zoom, layout, accessibility, a11y, website, orientation, notch, safe area, cutout, tv, television, touchscreen, tablet]
+triggers: [ui, frontend, web page, page, form, screen, button, menu, modal, dialog, navigation, keyboard, screen reader, contrast, zoom, layout, accessibility, a11y, website, orientation, notch, safe area, cutout, tv, television, touchscreen, tablet, image, images, picture, icon, alt text, chart, diagram, caption, captions, subtitles, transcript, video, audio]
 rationale: The default product already works for people with different vision, motor control and assistive technology; preferences may add comfort but never lower the floor.
 ---
 
@@ -193,11 +193,11 @@ do them, and this contract never requires the project owner to.
 
 | Rule | Automated check | Human check |
 |---|---|---|
-| 16 | A browser test runs the main flow in a phone-sized viewport upright and turned sideways; a source search fails on `screen.orientation.lock(` or a web app manifest `orientation` other than `any` (`natural` may not rotate), with no reason beside it. Checks SC 1.3.4. | Human check, "turn-it test": a person turns a real phone both ways partway through the main flow and finishes it. |
+| 16 | A browser test runs the main flow in a phone-sized viewport upright and turned sideways; a source search finds every `screen.orientation.lock(` call and every web app manifest `orientation` other than `any` (`natural` may not rotate), and fails each one with no reason written beside it; an essential lock with its reason passes. Checks SC 1.3.4. | Human check, "turn-it test": a person turns a real phone both ways partway through the main flow and finishes it. |
 | 17 | A lint fails when a page sets `viewport-fit=cover` and its fixed or sticky edges do not use `env(safe-area-inset-*)`. | Human check, "notch check": a person opens each main screen on a phone with a notch or cut-out, both ways up, and confirms no text or control sits under it. |
 | 18 | A browser test at 320 CSS px wide, and at a wide 16:9 viewport the project names (for example 1920×1080 CSS px) with room view or 200% zoom on, fails on page-level sideways scroll, a control outside the viewport, or body text below the project's recorded room-view size. | Human check, "sofa check": a person views the main screens on a TV from across a room, in room view or zoomed, reads every label and can see where focus is. |
 | 19 | One browser test runs the main flow three times: taps only (touch emulation), mouse only, keyboard only. Checks SC 2.5.1, and SC 2.5.6 (level AAA). | Human check, "switch-hands check": a person on a touchscreen laptop or a tablet with a keyboard finishes the main flow, moving from touch to keyboard to mouse partway. |
-| 20 | The axe-class scan fails on an image with no text alternative or a control with no name, and a source search fails on alt text that is a file name. Checks SC 1.1.1. A scan finds missing words, not wrong ones. | Human check, "say-it check": a person hears the main screens with a screen reader, or reads the list of alt texts, and says whether each one tells what the picture is for. |
+| 20 | The axe-class scan fails on an image with no text alternative or a control with no name, and a source search fails on alt text that is a file name. Checks SC 1.1.1, and SC 4.1.2 for the control with no name (as rule 6 does). A scan finds missing words, not wrong ones. | Human check, "say-it check": a person hears the main screens with a screen reader, or reads the list of alt texts, and says whether each one tells what the picture is for. |
 | 21 | A build check fails when a shipped video with sound has no caption track, or recorded audio has no transcript beside it. Checks SC 1.2.1 and 1.2.2; it cannot tell whether the captions are right. | Human check, "sound-off check": a person watches with the sound off and captions on, and says whether they could follow it. |
 | 22 | The axe-class scan's text-contrast rule, plus a token check that every text and background pair, and every control-edge pair, meets its ratio in each mode and theme. Checks SC 1.4.3, and SC 1.4.11 through the token check. | Human check, "daylight check": a person reads the main screens on a phone in bright light or at low brightness, and says what was hard to read. |
 

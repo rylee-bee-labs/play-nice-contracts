@@ -290,7 +290,7 @@ when" sets the scope above.
 
 ## Nothing About Us Without Us
 
-The people a feature is for take part in judging it. A disabled person's own
+The people a feature is for are invited to take part in judging it. A disabled person's own
 report is authoritative about their own experience: if it does not work for them,
 it does not work for them. It is never assumed, inferred or written for them, and
 it is not proof that the thing works for everyone else.
@@ -363,8 +363,8 @@ the contracts name for it. A result is written as "checked against SC 1.3.4 on
 ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
 Where ours is stricter, it stays stricter. Rule numbers are
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules) unless marked
-[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules). Rules 16 to 22 are
-drafted, not yet adopted.
+[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules). Rules 16 to 19 are
+new in accessibility 2.1.0, and rules 20 to 22 in 2.2.0.
 
 </div>
 

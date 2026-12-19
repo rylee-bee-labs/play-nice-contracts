@@ -8,7 +8,7 @@
       "id": "accessibility",
       "version": "2.2.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "a23a53118ce6183ffce9321d7c14174dff73d99ea01e36957b9d7399e2f50875",
+      "sha256": "0c0b5a466bb2af679de8a4c7a56d3f97fe6924c61af3af5b658eee5cc9d0fe08",
       "receipt": "aster-tundra-dovetail",
       "status": "canonical"
     },
@@ -16,7 +16,7 @@
       "id": "affordability",
       "version": "1.0.0",
       "path": "contracts/people/AFFORDABILITY.md",
-      "sha256": "0276e5791e341425594d414a3979428c10cdecdb3dc0f3f9bcfd11527a89feec",
+      "sha256": "e89f9601ccc2e5fbb840de4f6479bae254f773f195d2f0eccdc766d2f2347801",
       "receipt": "prairie-fern-quay",
       "status": "canonical"
     },
@@ -280,7 +280,7 @@
       "id": "speed-budget",
       "version": "1.0.0",
       "path": "contracts/surfaces/SPEED_BUDGET.md",
-      "sha256": "aaaf3e4e4fd9a17638ab6c2ae102e2af8a192fef1c2eac8b3c95385092c1bb8c",
+      "sha256": "38bd963e27423c244fb1ef35bff6cdf27513e27b173a92f83096f6c3fe15b18c",
       "receipt": "bramble-river-jetty",
       "status": "canonical"
     },
