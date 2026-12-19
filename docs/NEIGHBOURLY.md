@@ -1,0 +1,206 @@
+<!-- HEADER BADGE MISSING: the estate badge "Imperium Ridiculum Rylee Apis" (The Ridiculous Rylee-Bee Empire), Dec 18 file "Imperium Ridiculum Bee Badge.png", is not in the estate yet. Not recreated; add the approved original here. -->
+
+# The Neighbourly Software Estate
+
+### A Declaration of Interdependence
+
+<p align="center"><img src="images/neighbourly/motto-badge.jpg" alt="" width="200"></p>
+
+> *Lepidum sine necessitate, mire rigorosum.*<br>
+> Unnecessarily charming. Surprisingly rigorous.
+
+> **Status: DRAFT for the owner's review, 2026-12-19. Working title. Not canon.**
+> This page adds no rules. Each article says why, in a sentence, and then points at
+> the numbered rules that already do the work. Where a rule is missing, it points at
+> a gap change drafted beside this page. If this page and a contract ever disagree,
+> the contract wins: this page is the heart view of the same truth
+> ([floor, rule 13](../contracts/everyone/FLOOR.md#rules)).
+
+## Preamble
+
+Software can hurt people quietly, by default, at scale. A page that can't be zoomed,
+a game that needs two hands, a form that loses your work, a bill you didn't expect.
+Nobody here works alone and nobody uses software alone. We depend on each other,
+and we build like it.
+
+The word in the title is borrowed with thanks. *Interdependence* and *collective
+access* are the eighth and ninth of the
+[10 Principles of Disability Justice](https://sinsinvalid.org/10-principles-of-disability-justice/),
+written by Sins Invalid and first posted on 17 September 2015.¹
+
+## How to read an article
+
+- **The heading** is the promise, in our own silly words.
+- **Means** is the promise in plain words.
+- **Held by** lists the rules that already enforce it.
+- **Gap** names a missing rule and the draft change that would add it.
+
+---
+
+### I. Democracy Demands Accessibility
+
+**Means:** everyone can use it, by keyboard, screen reader, zoom, switch or touch.
+**Held by:** [floor 14](../contracts/everyone/FLOOR.md#rules) "Everyone can use it";
+[accessibility](../contracts/people/ACCESSIBILITY.md#rules), including
+44×44 px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
+**Note:** our floor meets the WCAG 2.2 AA success criteria it covers and is
+stricter where it says so. Targets are 44 px here; AA (SC 2.5.8) asks 24 px. Never
+lower ours to match. We say "checked against SC x.y.z on a date", never "conforms".
+
+### II. The People Demand Performant Rendering
+
+**Means:** it is fast enough on the devices people actually own, not only on ours.
+**Held by:** nothing yet.
+**Gap:** *Speed*: a recorded, measured budget for first useful view, input
+response and frame time, on a named device or a proxy labelled as a proxy.
+Drafted as a new contract, [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules).
+
+### III. No Taxation Without Documentation
+
+**Means:** nobody pays for missing knowledge. Interfaces, reasons and recovery steps
+are written down where the next person will look.
+**Held by:** [project context](../contracts/everyone/PROJECT_CONTEXT.md#rules);
+[handoff and continuity](../contracts/work/HANDOFF_AND_CONTINUITY.md#rules) 1, 3 and 7;
+[recovery and history](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules) 6
+"Recovery is for newcomers"; [floor 10](../contracts/everyone/FLOOR.md#rules).
+
+### IV. Equal Rights for All Aspect Ratios
+
+**Means:** it works on a phone held either way, a laptop, and a TV across the room.
+**Held by:** [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 8 to 10
+(zoom, wrap, no page-level sideways scroll).
+**Gap:** *Device inclusion*: orientation is not locked unless it must be, safe areas
+are respected, and touch, pointer and keyboard all work. Drafted as
+[accessibility](../contracts/people/ACCESSIBILITY.md#rules) rules 16 "Any way up",
+17 "Safe areas respected", 18 "Phone to TV" and 19 "Touch, pointer and keyboard".
+
+### V. No Character Shall Be Deprived of Anatomically Reasonable Elbows
+
+**Means:** every body is drawn with care: joints that work, hands that hold, feet
+that land. Disabled bodies, limb differences and mobility aids are ordinary and
+recurring, never the exception and never the joke.
+**Held by:** a project's own art rules, not this library. This article is about
+pictures, not software, so it stays here as a value and is enforced where the art
+is made. A deliberately stylised creature may be an art exception. A disabled
+character never is.
+
+### VI. Every Citizen Deserves a Reasonable Time to First Paint
+
+**Means:** something useful appears quickly, even on slow data and an older phone.
+**Held by:** nothing yet.
+**Gap:** *Speed* (as II) and *Affordability* (a page-weight budget for slow or
+metered data). Drafted as [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules)
+and [affordability](../contracts/people/AFFORDABILITY.md#rules) 3 "Light on data".
+
+### VII. Liberty, Equality, Interoperability
+
+**Means:** your things are yours. Open, versioned interfaces; you can leave and
+take everything with you.
+**Held by:** [ownership and portability](../contracts/everyone/OWNERSHIP_AND_PORTABILITY.md#rules)
+1, 2, 5 and 9 "Leaving is a documented operation";
+[capabilities, not vendors](../contracts/integration/CAPABILITIES_NOT_VENDORS.md#rules);
+[versions and discovery](../contracts/integration/VERSIONS_AND_DISCOVERY.md#rules) 1 and 2.
+
+### VIII. Whimsy Is a Public Utility
+
+**Means:** delight is for everyone, and it never tricks, rushes or startles anyone.
+Charm rests on real things.
+**Held by:** [sensory safety](../contracts/people/SENSORY_SAFETY.md#rules) 1 "Never
+flash or strobe", 4 and 11; [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules)
+6 "No manufactured urgency"; [themes](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules)
+2 and 4; [floor 1](../contracts/everyone/FLOOR.md#rules) "Say what's true".
+
+### IX. Your Diary Stays Your Diary *(new)*
+
+**Means:** private things stay private. Nothing is collected, shared or shown
+without consent, and health history is personal.
+**Held by:** [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules) 5 to 9;
+[public and private](../contracts/access/PUBLIC_AND_PRIVATE.md#rules) 9 "Health
+history stays personal"; [identity and roles](../contracts/access/IDENTITY_AND_ROLES.md#rules)
+5, 8 and 11; [floor 11](../contracts/everyone/FLOOR.md#rules).
+
+### X. No Mind Shall Be Made to Juggle *(new)*
+
+**Means:** nobody has to remember, decode or hurry to use it. Cognitive access is
+access, and WCAG AA covers little of it, so we name it.
+**Held by:** [human reliability](../contracts/people/HUMAN_RELIABILITY.md#rules) 2
+"Unnecessary cognitive load is technical debt" and 4; [attention and
+quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules) 7 "Don't store state in
+people" and 12; [what, why, next](../contracts/people/WHAT_WHY_NEXT.md#rules);
+[depth on demand](../contracts/people/DEPTH_ON_DEMAND.md#rules) 2 and 6;
+[plain language](../contracts/surfaces/PLAIN_LANGUAGE.md#rules).
+
+### XI. Every Wrong Turn Has a Way Home *(new)*
+
+**Means:** mistakes are safe. Work is saved as you go, errors say what to do next,
+and there is an undo or a way back.
+**Held by:** [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 7 "Errors
+explain" and 12; [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules)
+10 "Progress persists as it happens" and 11 "Leaving is always safe";
+[recovery and history](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules) 1 to 4.
+
+### XII. The Door Swings Both Ways *(new)*
+
+**Means:** the person decides. No dark patterns, no guilt, no forced upgrade, and
+it costs what it said it would. The core works without paying, on an older device.
+**Held by:** [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules) 6;
+[human reliability](../contracts/people/HUMAN_RELIABILITY.md#rules) 6 "Never imply
+obligation" and 7; [themes](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules)
+9 "Preferences belong to the person"; [ownership](../contracts/everyone/OWNERSHIP_AND_PORTABILITY.md#rules) 9;
+[floor 6](../contracts/everyone/FLOOR.md#rules).
+**Gap:** *Affordability*: the core is free, works on a phone about five years old,
+and says its costs up front. Drafted as a new contract,
+[affordability](../contracts/people/AFFORDABILITY.md#rules).
+
+---
+
+## Nothing About Us Without Us
+
+The people a feature is for take part in judging it. A disabled person's own
+report is the strongest evidence we have, and it is never assumed, inferred or
+written for them. Nobody is required to test: asking is an invitation, and "no" is
+a full answer.
+
+## The Burden of Proof
+
+Every claim says how far it got. Five steps, kept apart:
+
+1. **Intended**: someone meant it.
+2. **Implemented**: the code exists.
+3. **Checked by a machine**: an automated check ran on this build (say which).
+4. **Checked by a person**: a named human check ran (say who and how).
+5. **Reported by the people it is for**: someone it serves said it works for them.
+
+"Unknown" is a fine answer. An automated pass is not accessibility: scans are
+proxies ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
+A throttled desktop is not a cheap phone: label proxies. Grades follow
+[testing and evidence](../contracts/work/TESTING_AND_EVIDENCE.md#rules) 6 and 7
+and [floor 7](../contracts/everyone/FLOOR.md#rules).
+
+No new report. A project shows these steps in the receipt it already writes. Each
+article that applies gets one cheap automated check and one named human check;
+anything not run says "not run".
+
+## Exceptions
+
+Written down, with the reason, an owner and a date to look again. An exception
+never lowers the floor
+([themes 10](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules) "The floor is
+structural"; [accessibility 15](../contracts/people/ACCESSIBILITY.md#rules)).
+
+## The Right of Peaceful Refactoring
+
+Anyone may make working code simpler or faster without changing what it does, if
+they show it still does the same thing, measured against its own noise.
+
+## Motto
+
+*The revolution will be keyboard navigable.*
+
+<p align="center"><img src="images/neighbourly/wax-seal.jpg" alt="" width="160"></p>
+
+<p align="center"><em>Per facetiam ad astra.</em><br>Through whimsy, to the stars.</p>
+
+---
+
+<sub>The motto badge and wax seal were made for the estate on 2026-12-18 with ChatGPT and picked by the owner; the inscriptions are playful estate Latin, kept exactly. The pictures repeat words written out beside them, so they carry empty alt text. *Lepidum* has good company: Catullus opens his first poem by offering a *lepidum novum libellum*, a charming new little book. *Per facetiam ad astra* plays on the old motto *per aspera ad astra*, through hardships to the stars.<br>¹ Sins Invalid, [10 Principles of Disability Justice](https://sinsinvalid.org/10-principles-of-disability-justice/), read 2026-12-19. The page does not number the principles; we count them in the order it lists them. The live page shows no year; 17 September 2015 is the posting date on the Internet Archive's copy of its old address, captured 21 September 2015 ([archive listing](https://web.archive.org/web/2015*/sinsinvalid.org/blog/10-principles-of-disability-justice)).<br>Also: W3C, [Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/), SC 2.5.8 Target Size (Minimum). Rule numbers checked against this library at a96afbce on 2026-12-19; the draft rules are on the branch `draft/neighbourly-1219`.</sub>

@@ -1,0 +1,70 @@
+# Neighbourly pilot: one site and one game
+
+> Status: DRAFT proposal, 2026-12-19, for the owner's review. It adds no rule and starts nothing until she picks.
+> It tries the three draft changes in [NEIGHBOURLY.md](../NEIGHBOURLY.md) (speed budget, screen shapes and input,
+> affordability) on real releases before anyone proposes them for the floor.
+
+## The question
+
+Do the three draft rules catch real problems, at a cost worth paying? One release of one site and one game should
+show it. Nothing here is a new report: the pilot adds three rows to the offer receipt each release already gets
+(uat-harness `docs/offer-receipt.md`).
+
+## The picks (recommended first)
+
+**Site: the portfolio front door** (`portfolio`, branch `dev` at `5154d7bf`).
+- Why: it is public, so strangers arrive on phones and data plans nobody here chose.
+- Already measured: a page-weight budget in CI (`door/budgets.json`: the front page's first view 300,000 bytes and
+  whole page 450,000 bytes, uncompressed, fonts counted; `scripts/page_weight.py --check` in site-smoke), and axe
+  for WCAG 2.2 A and AA at desktop and phone size (`tests/a11y.mjs`).
+- Not measured yet: speed on a named slow device; safe areas and orientation (only the comics player's CSS
+  mentions them).
+- Other choice: Project Home. It is used every day, but it is private and on the home network, so the
+  affordability rule would test less there.
+
+**Game: Spool** (`felt-rpg`, `play/spool-first-block/`, main at `0946957`).
+- Why: it already plays on a phone, a laptop and a 65-inch TV.
+- Already measured: `scripts/bench.mjs --gate` fails a desktop p95 frame time over 16.7 ms at worlds 1, 4 and 8,
+  an integrated-GPU p95 over 33.3 ms at worlds 1 and 4, or a precache over 4 MB (`GATES`, line 36). Safe areas and
+  orientation are handled in `viewport.js` and covered by `test/viewport.test.mjs`.
+- Not measured yet: the TV and tablet sizes are reported, never gated, and the city world is reported only ("its
+  gate is the owner's to set", line 51).
+- Other choice: Epoch. It is public, but it has fewer checks to build on.
+
+## Where they stand today
+
+`playnice check .` on 2026-12-19 (run with `tools/playnice/playnice` from this repo). These are the tool's flags,
+not confirmed bugs: many are in `archive/` or in tests. Sorting them is part of the pilot.
+
+| Repo at commit | State | Flags |
+|---|---|---|
+| felt-rpg `0946957` | fix needed | HTML basics healthy (47 pages); no Play-Nice block in AGENTS.md; 69 `innerHTML` spots; 4 private-address strings in Theater Night server tests; no adoption manifest |
+| portfolio `5154d7bf` | fix needed | no Play-Nice block; 6 HTML problems; 258 `innerHTML` spots; 8 private-address or domain strings, mostly in `archive/`; no adoption manifest |
+
+## What the pilot does, per release
+
+1. Sort the `playnice check` flags into real and not real, and fix only what the release touches.
+2. Run the checks that already exist (page weight and axe; `bench.mjs` on the igpu and desktop tiers).
+3. Add three rows to the release's offer receipt, one per draft rule. Each row says PASS, FAIL, UNKNOWN or
+   NOT RUN (with a reason), names the check that produced it, and says whether it came from a machine (a proxy) or
+   from a person who used it. A slowed-down desktop is a proxy, never "an old phone".
+4. Nobody is asked to test. If a player or visitor tells us something, it goes in the receipt as their report.
+
+## How we know it worked
+
+- **Escaped defects:** problems a person found in the 14 days after the release that one of the three rules should
+  have caught. Count them against the release before.
+- **Cost:** minutes spent on the three new rows, inside the receipt's existing 45-minute budget.
+- One release each is a small sample. It can show that a rule catches something, or costs too much. It cannot prove
+  a rule prevents problems.
+
+## After one release of each
+
+Keep, change or drop each rule, with the receipts as evidence. A kept rule then goes through the contracts' usual
+review. Contract files are code-owned, so a merge waits for the owner's tap.
+
+## Needs the owner
+
+- Pick the site and the game (or swap either).
+- Any merge of the draft contracts.
+- The portfolio's deploy stays her tap, as now. The pilot deploys nothing of its own.
