@@ -66,6 +66,11 @@ and 19).
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules), including
 44×44 CSS px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
 
+**Gap:** pictures without words, recorded media without captions, and no contrast
+number. Drafted as [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 20
+"Pictures have words", 21 "Captions and descriptions" and 22 "Contrast at least
+the minimum".
+
 **WCAG:** no conformance claim. [Accessibility targets, criterion by
 criterion](#accessibility-targets-criterion-by-criterion) lists the WCAG 2.2
 success criterion each rule aims at and how each is checked.
@@ -358,7 +363,7 @@ the contracts name for it. A result is written as "checked against SC 1.3.4 on
 ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
 Where ours is stricter, it stays stricter. Rule numbers are
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules) unless marked
-[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules). Rules 16 to 19 are
+[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules). Rules 16 to 22 are
 drafted, not yet adopted.
 
 </div>
@@ -373,10 +378,12 @@ drafted, not yet adopted.
 | Real names and labels (6) | 4.1.2 Name, Role, Value (A); 3.3.2 Labels or Instructions (A) | Same aim; native controls preferred | Machine: the axe-class scan, for part of it. |
 | Errors explain (7) | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | Wider: also says what still works | None named yet. |
 | 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px wide, and at a wide 16:9 viewport with room view or 200% zoom on. Rule 8's gate: a machine runs the release build in a real browser at 640 and 320 CSS px ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes); [testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). Person: none required; a report is welcome as an invited check. |
-| Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum"; forced colours is a system mode, with no criterion named here | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
+| Contrast and forced colours (11, 22) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | Same minimum: text 4.5:1, large text 3:1, controls and graphics 3:1 (rule 22). Rule 11 aims above it, at "a comfortable band"; forced colours is a system mode, with no criterion named here | Machine: the axe-class scan reads text contrast; rule 22's token check reads every pair in each mode and theme. Person: "daylight check". Nothing checks the top of the band. |
 | No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run (partly covers rule 13; no check named for rule 13). Person: "switch-hands check" (rule 19). |
 | Any way up (16) | 1.3.4 Orientation (AA) | Same aim, with the reason beside any lock | Machine: rule 16's browser test and source search. Person: "turn-it test". |
 | Touch, pointer and keyboard, switching partway (19) | 2.5.6 Concurrent Input Mechanisms (AAA) | Aims at an AAA criterion | Machine: rule 19's three-way run. Person: "switch-hands check". |
+| Pictures have words; decoration is skipped (20) | 1.1.1 Non-text Content (A) | Same aim, with its decoration exception | Machine: the axe-class scan, and a source search for alt text that is a file name. Person: "say-it check". |
+| Captions, transcripts and descriptions for recorded media (21) | 1.2.1, 1.2.2 and 1.2.3 (A) | Same aim; 1.2.4 Captions (Live) and 1.2.5 Audio Description (AA) not drafted | Machine: rule 21's build check for a caption track or transcript. Person: "sound-off check". |
 | No flashing (sensory 1) | 2.3.1 Three Flashes or Below Threshold (A) | Stricter: no flashing at all, not a threshold | None named yet. |
 | Nothing moves on its own; motion off unless wanted (sensory 4, 6) | 2.2.2 Pause, Stop, Hide (A); 2.3.3 Animation from Interactions (AAA) | Stricter: motion is reduced or off by default | Done when, with reduced motion on, no non-essential animation runs; who checks is not named. Suggested, not required: a CI check that flags motion not gated by reduced-motion. |
 | Sound only when asked (sensory 11) | 1.4.2 Audio Control (A) | Stricter: nothing plays unasked | Done when no sound or haptics fire unasked; who checks is not named. |
@@ -385,10 +392,10 @@ For the accessibility rows, an axe-class scan with no serious or critical issues
 is also part of done. It reads some of these criteria, not all, and it is a
 proxy ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)).
 
-No rule aims yet at some WCAG 2.2 A and AA criteria, including 1.1.1 Non-text
-Content, the captions and audio description criteria under 1.2, 2.4.11 Focus Not
-Obscured (Minimum), 3.3.7 Redundant Entry and 3.3.8 Accessible Authentication
-(Minimum). These are open, not passed.
+No rule aims yet at some WCAG 2.2 AA criteria, including 1.2.4 Captions (Live),
+1.2.5 Audio Description (Prerecorded), 2.4.11 Focus Not Obscured (Minimum) and
+3.3.8 Accessible Authentication (Minimum), or at the A criterion 3.3.7 Redundant
+Entry. These are open, not passed.
 
 <div markdown="1" style="break-inside: avoid">
 
@@ -466,7 +473,8 @@ fresh read; check them against the Recommendation before this page is published.
 Rule numbers and quoted rule titles were checked on 2026-12-19 against the
 contracts on the branch `draft/neighbourly-1219`: main at a96afbce plus the draft
 changes (speed budget, affordability, accessibility 16 to 19 and its zoom-gate
-note, secrets and data 12, working together 16, testing and evidence 12).
+note, secrets and data 12, working together 16, testing and evidence 12), and,
+on the stacked branch `draft/a11y-gaps-1219`, accessibility 20 to 22.
 
 The articles are kept whole when printed from a renderer that keeps inline
 styles. GitHub strips them, so a print from GitHub may split an article across
