@@ -33,7 +33,8 @@ written by Sins Invalid and first posted on 17 September 2015.¹
 - **The heading** is the promise, in our own silly words.
 - **Means** is the promise in plain words.
 - **Held by** lists the rules that already enforce it.
-- **Gap** names a missing rule and the draft change that would add it.
+- **Gap** names a missing rule and, where one exists, the draft change that would
+  add it.
 
 ---
 
@@ -112,12 +113,26 @@ flash or strobe", 4 and 11; [attention and quiet](../contracts/people/ATTENTION_
 
 ### IX. Your Diary Stays Your Diary *(new)*
 
-**Means:** private things stay private. Nothing is collected, shared or shown
-without consent, and health history is personal.
-**Held by:** [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules) 5 to 9;
-[public and private](../contracts/access/PUBLIC_AND_PRIVATE.md#rules) 9 "Health
-history stays personal"; [identity and roles](../contracts/access/IDENTITY_AND_ROLES.md#rules)
-5, 8 and 11; [floor 11](../contracts/everyone/FLOOR.md#rules).
+**Means:** private things stay private because of how the system is built, not
+only because someone promised or a box was ticked. Every record gets a class when
+it is written, and screens, logs, exports and model context follow that class on
+their own. One person's private material is absent from everyone else's data,
+administrators included. Secrets stay in secret storage, scans keep them out of
+tracked files, and a leaked one is revoked and rotated first. Being inside the
+network is not proof of who you are; risky actions need fresh proof, and every
+grant is named, bounded and expiring. Health history stays personal.
+**Held by:** [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules) 1,
+3 to 9, and 11 "Prove the classes by test";
+[identity and roles](../contracts/access/IDENTITY_AND_ROLES.md#rules) 1, 5, 8, 9
+"Running a system is not reading its contents", 11 and 13;
+[public and private](../contracts/access/PUBLIC_AND_PRIVATE.md#rules) 2, 6 and 9
+"Health history stays personal";
+[calling other services](../contracts/integration/CALLING_OTHER_SERVICES.md#rules) 4
+(never strip TLS verification); [floor](../contracts/everyone/FLOOR.md#rules) 11
+and 16.
+**Gap, not drafted:** collecting only what the core use needs, and asking before
+collecting anything personal. No contract says either yet, so this page does not
+promise them.
 
 ### X. No Mind Shall Be Made to Juggle *(new)*
 
