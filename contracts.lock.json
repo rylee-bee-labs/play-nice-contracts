@@ -342,10 +342,10 @@
     },
     {
       "id": "working-together",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/everyone/WORKING_TOGETHER.md",
-      "sha256": "b41ed162bf835ac6519ddf2ebc3858d9030851a9eb00aa94d4d928d935abe8c7",
-      "receipt": "spool-hazel-drift",
+      "sha256": "2246df8f6fa29f001d399372ad662b52f27e8037cec2c7be2b8ba1f9f022b52d",
+      "receipt": "cedar-fern-inkstone",
       "status": "canonical"
     }
   ]

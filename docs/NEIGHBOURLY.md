@@ -292,8 +292,9 @@ it is not proof that the thing works for everyone else.
 
 **Held by:** [floor 7](../contracts/everyone/FLOOR.md#rules);
 [truth and evidence](../contracts/everyone/TRUTH_AND_EVIDENCE.md#rules) 1 and 3.
-**Gap, not drafted:** no rule requires the people a feature is for to take part
-in judging it.
+**Gap:** no rule yet invites the people a feature is for to take part in judging
+it. Drafted as [working together](../contracts/everyone/WORKING_TOGETHER.md#rules)
+16 "Invite the people it is for": an invitation, never a requirement.
 
 </div>
 

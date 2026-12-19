@@ -15,7 +15,7 @@ All participants: truth, status words, asking, working together, recovery, owner
 | [Recovery and History](RECOVERY_AND_HISTORY.md) | `recovery-and-history` | 2.0.0 | 11 of 12 |
 | [Status and State](STATUS_AND_STATE.md) | `status-and-state` | 2.1.0 | 10 of 12 |
 | [Truth and Evidence](TRUTH_AND_EVIDENCE.md) | `truth-and-evidence` | 2.0.0 | 7 of 10 |
-| [Working Together](WORKING_TOGETHER.md) | `working-together` | 2.0.0 | 13 of 15 |
+| [Working Together](WORKING_TOGETHER.md) | `working-together` | 2.1.0 | 13 of 16 |
 
 ## The Play-Nice Floor
 
@@ -156,7 +156,7 @@ Rules marked MUST, in short ([all the rules](TRUTH_AND_EVIDENCE.md#rules)):
 
 ## Working Together
 
-`working-together` · version 2.0.0 · canonical · [full text](WORKING_TOGETHER.md)
+`working-together` · version 2.1.0 · canonical · [full text](WORKING_TOGETHER.md)
 
 Offer work and let the other side shape it. Size each contribution to the participant, credit sources, and turn every criticism into something actionable.
 

@@ -198,7 +198,7 @@ def test_duplicate_receipt_fails(tmp_repo):
     target = tmp_repo / "contracts" / "everyone" / "WORKING_TOGETHER.md"
     text = target.read_text()
     # give WORKING_TOGETHER the same receipt as STATUS_AND_STATE
-    text = text.replace("spool-hazel-drift", "tidal-quill-meadow")
+    text = text.replace("cedar-fern-inkstone", "tidal-quill-meadow")
     target.write_text(text)
     errors = ct.validate_library()
     assert any("duplicate receipt" in e for e in errors), errors
@@ -1616,7 +1616,7 @@ def test_working_together_contract_exists(lib):
     ]
     assert len(c) == 1
     c = c[0]
-    assert c["front_matter"]["version"] == "2.0.0"
+    assert c["front_matter"]["version"] == "2.1.0"
     assert c["front_matter"]["status"] == "canonical"
     assert c["front_matter"]["layer"] == "everyone"
     assert c["receipts"], "receipt present"
@@ -1776,9 +1776,9 @@ def test_working_together_carries_collaboration_triggers(lib):
     ]
     assert len(c) == 1
     c = c[0]
-    assert c["front_matter"]["version"] == "2.0.0"
+    assert c["front_matter"]["version"] == "2.1.0"
     assert c["front_matter"]["layer"] == "everyone"
-    assert c["receipts"] == ["spool-hazel-drift"]
+    assert c["receipts"] == ["cedar-fern-inkstone"]
     trig = set(c["front_matter"]["triggers"])
     assert {"contribution", "negotiate", "assign", "delegate"} <= trig
 
@@ -1813,7 +1813,7 @@ def test_working_together_integrates(lib):
         for x in lib.load_library()
         if x["front_matter"]["contract_id"] == "working-together"
     ][0]
-    assert c["front_matter"]["version"] == "2.0.0"
+    assert c["front_matter"]["version"] == "2.1.0"
     assert "the contribution both sides can sustain" in wt
     orc = _norm(lib, "orchestration")
     assert "negotiation, not a decree" in orc
@@ -1913,7 +1913,7 @@ def test_collaborative_good_faith_integrates(lib):
         for x in lib.load_library()
         if x["front_matter"]["contract_id"] == "working-together"
     ][0]
-    assert c["front_matter"]["version"] == "2.0.0"
+    assert c["front_matter"]["version"] == "2.1.0"
     # candid without cruel: v2 carries it as a good/bad example pair
     assert "corrected without humiliation" in wt
     orc = _norm(lib, "orchestration")
@@ -1953,13 +1953,13 @@ def test_receipt_rotation_enforced_for_meaningful_changes(tmp_repo):
     """Git-history rule: a canonical contract whose version changed MINOR/MAJOR
     (meaningful) without rotating its receipt fails validation."""
     ct = _load_ct_from(tmp_repo)
-    # HEAD has working-together @2.0.0 with the merged-pack receipt. Bump the
+    # HEAD has working-together @2.1.0 with the merged-pack receipt. Bump the
     # version MINOR again WITHOUT rotating the receipt -> violation.
     target = tmp_repo / "contracts" / "everyone" / "WORKING_TOGETHER.md"
     text = target.read_text()
-    assert "version: 2.0.0" in text
+    assert "version: 2.1.0" in text
     target.write_text(
-        text.replace("version: 2.0.0", "version: 2.1.0").replace(
+        text.replace("version: 2.1.0", "version: 2.2.0").replace(
             "A no is complete.", "A no is complete, full stop."
         )
     )
@@ -2125,8 +2125,8 @@ def test_working_together_and_neighbors_cross_reference(lib):
         if x["front_matter"]["contract_id"] == "working-together"
     ][0]
     assert "see the floor, rules 16 and 17" in _norm(lib, "working-together")
-    assert c["front_matter"]["version"] == "2.0.0"
-    assert c["receipts"] == ["spool-hazel-drift"]
+    assert c["front_matter"]["version"] == "2.1.0"
+    assert c["receipts"] == ["cedar-fern-inkstone"]
     assert "see ask-for-help" in _norm(lib, "orchestration")
     assert "see ask-for-help" in _norm(lib, "project-context")
 
