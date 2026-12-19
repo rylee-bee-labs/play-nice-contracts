@@ -16,7 +16,7 @@ AI agents and anyone doing the work: bounded work, handoffs, testing, git, proof
 | [Observability](OBSERVABILITY.md) | `observability` | 2.0.0 | 4 of 9 |
 | [Orchestration](ORCHESTRATION.md) | `orchestration` | 2.0.0 | 2 of 14 |
 | [Search Before Building](SEARCH_BEFORE_BUILDING.md) | `search-before-building` | 2.0.0 | 4 of 12 |
-| [Testing and Evidence](TESTING_AND_EVIDENCE.md) | `testing-and-evidence` | 2.0.0 | 5 of 13 |
+| [Testing and Evidence](TESTING_AND_EVIDENCE.md) | `testing-and-evidence` | 2.1.0 | 5 of 13 |
 
 ## Agent Behavior
 
@@ -123,7 +123,7 @@ Rules marked MUST, in short ([all the rules](SEARCH_BEFORE_BUILDING.md#rules)):
 
 ## Testing and Evidence
 
-`testing-and-evidence` · version 2.0.0 · canonical · [full text](TESTING_AND_EVIDENCE.md)
+`testing-and-evidence` · version 2.1.0 · canonical · [full text](TESTING_AND_EVIDENCE.md)
 
 Use deterministic machinery first; save model calls for judgment. "It works" is a claim about evidence: name the grade, show the command, never quietly upgrade one.
 

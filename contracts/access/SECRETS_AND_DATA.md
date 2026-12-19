@@ -1,7 +1,7 @@
 ---
 contract_id: secrets-and-data
 title: Secrets and Data
-version: 2.0.0
+version: 2.1.0
 status: canonical
 layer: access
 applies: [services, configs, exports, logs, agents, data]
@@ -9,7 +9,7 @@ triggers: [secret, api key, token, password, credential, env, environment variab
 rationale: Secret values live only in secret storage, every record carries a class that decides where it may appear, and both are enforced by structure and tests, not by memory.
 ---
 
-<!-- contract-receipt: quiet-cedar-satchel -->
+<!-- contract-receipt: timber-bramble-gatehouse -->
 
 # Secrets and Data
 
@@ -17,7 +17,8 @@ rationale: Secret values live only in secret storage, every record carries a cla
 
 Configs carry references; values live in secret storage. Every record
 has a class — public, private, secret — that decides where it may
-appear. Enforce both by construction, not by care alone.
+appear. Keep only the personal data the core use needs, and ask before
+taking more. Enforce all of it by construction, not by care alone.
 
 ## Applies when
 
@@ -25,6 +26,7 @@ appear. Enforce both by construction, not by care alone.
   exports that could carry one.
 - You model data that mixes sensitivity levels, or share anything —
   files, backups, agent context — with other systems or people.
+- You decide what personal data a system asks for, keeps or infers.
 - Not this contract's job: who may do what (identity-and-roles);
   repository publish hygiene and canary scans (public-and-private).
   The floor already says keep secrets secret — see the floor, rule 11.
@@ -66,6 +68,10 @@ appear. Enforce both by construction, not by care alone.
     agent stays blind to the token it is fixing. (MUST)
 11. Prove the classes by test: an export that leaks private material
     should fail a test, not just break a policy. (SHOULD)
+12. Collect only what the core use needs: the thing the person came to
+    do. Each kind of personal data a system keeps names the use that
+    needs it. Anything more is asked for first, in plain words, before
+    it is collected, and saying no leaves the core use working. (MUST)
 
 ## Examples
 
@@ -77,6 +83,11 @@ appear. Enforce both by construction, not by care alone.
 - Sharing a settings export shares preferences and layout choices and
   cannot include journals or tokens: the class filter makes it
   structurally impossible.
+- Good: a recipe box needs no birthday to save a recipe, so it never
+  asks for one; a "remind me on my birthday" switch asks for it then,
+  and recipes still save with the switch off.
+- Bad: sign-up asks for a phone number "for security" and the app
+  will not open without one, when the core use never needed it.
 
 ## Why
 
@@ -95,6 +106,9 @@ class-filtered exports, and scanners that catch the shapes.
   agents and logs can't reach any of them.
 - Rotating a token means editing one value in the store; a run proves
   nothing else moved.
+- Every kind of personal data the system keeps names the use that needs
+  it, and declining each optional one still leaves the core use
+  working.
 
 ## Machine notes
 

@@ -10,7 +10,7 @@ Identity and roles, secrets and data, public and private.
 |---|---|---|---|
 | [Identity and Roles](IDENTITY_AND_ROLES.md) | `identity-and-roles` | 2.0.2 | 13 of 14 |
 | [Public and Private](PUBLIC_AND_PRIVATE.md) | `public-and-private` | 2.0.0 | 9 of 9 |
-| [Secrets and Data](SECRETS_AND_DATA.md) | `secrets-and-data` | 2.0.0 | 9 of 11 |
+| [Secrets and Data](SECRETS_AND_DATA.md) | `secrets-and-data` | 2.1.0 | 10 of 12 |
 
 ## Identity and Roles
 
@@ -54,9 +54,9 @@ Rules marked MUST, in short ([all the rules](PUBLIC_AND_PRIVATE.md#rules)):
 
 ## Secrets and Data
 
-`secrets-and-data` · version 2.0.0 · canonical · [full text](SECRETS_AND_DATA.md)
+`secrets-and-data` · version 2.1.0 · canonical · [full text](SECRETS_AND_DATA.md)
 
-Configs carry references; values live in secret storage. Every record has a class — public, private, secret — that decides where it may appear. Enforce both by construction, not by care alone.
+Configs carry references; values live in secret storage. Every record has a class — public, private, secret — that decides where it may appear. Keep only the personal data the core use needs, and ask before taking more. Enforce all of it by construction, not by care alone.
 
 Rules marked MUST, in short ([all the rules](SECRETS_AND_DATA.md#rules)):
 
@@ -69,3 +69,4 @@ Rules marked MUST, in short ([all the rules](SECRETS_AND_DATA.md#rules)):
 - **8.** Exports cannot carry secret values, and they carry per-record classes so imports preserve them.
 - **9.** One person's `private` material is invisible to everyone else, including administrators
 - **10.** Secret values appear only inside an explicitly authorized, step-up-checked workflow (see identity-and-roles).
+- **12.** Collect only what the core use needs
