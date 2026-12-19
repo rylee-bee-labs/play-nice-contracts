@@ -44,9 +44,9 @@ written by Sins Invalid and first posted on 17 September 2015.¹
 **Held by:** [floor 14](../contracts/everyone/FLOOR.md#rules) "Everyone can use it";
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules), including
 44×44 px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
-**Note:** our floor meets the WCAG 2.2 AA success criteria it covers and is
-stricter where it says so. Targets are 44 px here; AA (SC 2.5.8) asks 24 px. Never
-lower ours to match. We say "checked against SC x.y.z on a date", never "conforms".
+**WCAG:** no conformance claim. [Accessibility targets, criterion by
+criterion](#accessibility-targets-criterion-by-criterion) lists the WCAG 2.2
+success criterion each rule aims at and how each is checked.
 
 ### II. The People Demand Performant Rendering
 
@@ -144,7 +144,9 @@ promise them.
 ### X. No Mind Shall Be Made to Juggle *(new)*
 
 **Means:** nobody has to remember, decode or hurry to use it. Cognitive access is
-access, and WCAG AA covers little of it, so we name it.
+access. Few of the criteria in the
+[accessibility targets](#accessibility-targets-criterion-by-criterion) reach it,
+so we name it here.
 **Held by:** [human reliability](../contracts/people/HUMAN_RELIABILITY.md#rules) 2
 "Unnecessary cognitive load is technical debt" and 4; [attention and
 quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules) 7 "Don't store state in
@@ -241,6 +243,44 @@ content), or a machine check for whether a drawing treats a body with care
 not run says "not run", and the claim it would support waits. No new report: a
 project records these in the receipt it already writes.
 
+## Accessibility targets, criterion by criterion
+
+We claim no WCAG conformance, and a passing check is not one. Each row names the
+WCAG 2.2 success criterion a rule aims at, how our rule compares, and the checks
+the contracts name for it. A result is written as "checked against SC 1.3.4 on
+2026-12-19", with machine and person results apart
+([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
+Where ours is stricter, it stays stricter. Rule numbers are
+[accessibility](../contracts/people/ACCESSIBILITY.md#rules) unless marked
+[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules).
+
+| Our target | WCAG 2.2 criterion (level) | Ours against it | How it is checked |
+|---|---|---|---|
+| Keyboard alone, no traps, Escape closes (1, 14) | 2.1.1 Keyboard (A); 2.1.2 No Keyboard Trap (A) | Same aim, plus Escape and focus return | Machine: keyboard-only run of the main flow (rule 19). Done when a keyboard-only walkthrough of the main flows has no dead ends; who walks it is not named. |
+| Focus visible, in reading order (2) | 2.4.7 Focus Visible (AA); 2.4.3 Focus Order (A) | Same aim | Person: the "sofa check" looks for focus on a TV (rule 18). No machine check named. |
+| Targets at least 44×44 CSS px (3) | 2.5.8 Target Size (Minimum) (AA): 24×24 CSS px | Stricter: the size of 2.5.5 (AAA), without its exceptions | None named yet. |
+| Meaning in words, not colour, icon or position alone (4) | 1.4.1 Use of Color (A); 1.3.3 Sensory Characteristics (A) | Wider: also glow and expression | Done when every status reads as text; who checks is not named. |
+| Headings in order, landmarks, skip link (5) | 1.3.1 Info and Relationships (A); 2.4.1 Bypass Blocks (A) | Stricter: no heading level skipped | Machine: the axe-class scan, for part of it. |
+| Real names and labels (6) | 4.1.2 Name, Role, Value (A); 3.3.2 Labels or Instructions (A) | Same aim; native controls preferred | Machine: the axe-class scan, for part of it. |
+| Errors explain (7) | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | Wider: also says what still works | None named yet. |
+| 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px and zoomed. Person: real-browser zoom, a human check ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). |
+| Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum" | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
+| No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run. Person: "switch-hands check". |
+| Any way up (16) | 1.3.4 Orientation (AA) | Same aim, with the reason beside any lock | Machine: rule 16's browser test and source search. Person: "turn-it test". |
+| Touch, pointer and keyboard, switching partway (19) | 2.5.6 Concurrent Input Mechanisms (AAA) | Aims at an AAA criterion | Machine: rule 19's three-way run. Person: "switch-hands check". |
+| No flashing (sensory 1) | 2.3.1 Three Flashes or Below Threshold (A) | Stricter: no flashing at all, not a threshold | None named yet. |
+| Nothing moves on its own; motion off unless wanted (sensory 4, 6) | 2.2.2 Pause, Stop, Hide (A); 2.3.3 Animation from Interactions (AAA) | Stricter: motion is reduced or off by default | Done when, with reduced motion on, no non-essential animation runs; who checks is not named. Suggested, not required: a CI check that flags motion not gated by reduced-motion. |
+| Sound only when asked (sensory 11) | 1.4.2 Audio Control (A) | Stricter: nothing plays unasked | Done when no sound or haptics fire unasked; who checks is not named. |
+
+For the accessibility rows, an axe-class scan with no serious or critical issues
+is also part of done. It reads some of these criteria, not all, and it is a
+proxy ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)).
+
+No rule aims yet at some WCAG 2.2 A and AA criteria, including 1.1.1 Non-text
+Content, the captions and audio description criteria under 1.2, 2.4.11 Focus Not
+Obscured (Minimum), 3.3.7 Redundant Entry and 3.3.8 Accessible Authentication
+(Minimum). These are open, not passed.
+
 ## Exceptions
 
 Written down, with the reason, an owner and a date to look again. An exception
@@ -263,4 +303,4 @@ they show it still does the same thing, measured against its own noise.
 
 ---
 
-<sub>The motto badge and wax seal were made for the estate on 2026-12-18 with ChatGPT and picked by the owner; the inscriptions are playful estate Latin, kept exactly. The pictures repeat words written out beside them, so they carry empty alt text. *Lepidum* has good company: Catullus opens his first poem by offering a *lepidum novum libellum*, a charming new little book. *Per facetiam ad astra* plays on the old motto *per aspera ad astra*, through hardships to the stars.<br>¹ Sins Invalid, [10 Principles of Disability Justice](https://sinsinvalid.org/10-principles-of-disability-justice/), read 2026-12-19. The page does not number the principles; we count them in the order it lists them. The live page shows no year; 17 September 2015 is the posting date on the Internet Archive's copy of its old address, captured 21 September 2015 ([archive listing](https://web.archive.org/web/2015*/sinsinvalid.org/blog/10-principles-of-disability-justice)).<br>Also: W3C, [Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/), SC 2.5.8 Target Size (Minimum). Rule numbers checked against this library at a96afbce on 2026-12-19; the draft rules are on the branch `draft/neighbourly-1219`.</sub>
+<sub>The motto badge and wax seal were made for the estate on 2026-12-18 with ChatGPT and picked by the owner; the inscriptions are playful estate Latin, kept exactly. The pictures repeat words written out beside them, so they carry empty alt text. *Lepidum* has good company: Catullus opens his first poem by offering a *lepidum novum libellum*, a charming new little book. *Per facetiam ad astra* plays on the old motto *per aspera ad astra*, through hardships to the stars.<br>¹ Sins Invalid, [10 Principles of Disability Justice](https://sinsinvalid.org/10-principles-of-disability-justice/), read 2026-12-19. The page does not number the principles; we count them in the order it lists them. The live page shows no year; 17 September 2015 is the posting date on the Internet Archive's copy of its old address, captured 21 September 2015 ([archive listing](https://web.archive.org/web/2015*/sinsinvalid.org/blog/10-principles-of-disability-justice)).<br>Also: W3C, [Web Content Accessibility Guidelines 2.2](https://www.w3.org/TR/WCAG22/), Recommendation 12 December 2024. The accessibility contract's sources, read 2026-12-19, cover SC 1.3.4, 1.4.10, 2.5.1, 2.5.5, 2.5.6 and 2.5.8; the other criterion numbers, names and levels in the targets table were written without a fresh read, so check them against the Recommendation before this page is published. Rule numbers checked against this library at a96afbce on 2026-12-19; the draft rules are on the branch `draft/neighbourly-1219`.</sub>
