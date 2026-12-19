@@ -1,7 +1,7 @@
 {
   "schema": "play-nice/lock-v1",
   "generated_from": {
-    "contract_count": 41
+    "contract_count": 42
   },
   "contracts": [
     {
@@ -266,6 +266,14 @@
       "path": "contracts/surfaces/SETUP_CHECKS_ITSELF.md",
       "sha256": "9d4e57e1853a728a746525f2f7922bde38d4d013fdd35ff4c38d2f271826aa94",
       "receipt": "harvest-web-thistle",
+      "status": "canonical"
+    },
+    {
+      "id": "speed-budget",
+      "version": "1.0.0",
+      "path": "contracts/surfaces/SPEED_BUDGET.md",
+      "sha256": "aaaf3e4e4fd9a17638ab6c2ae102e2af8a192fef1c2eac8b3c95385092c1bb8c",
+      "receipt": "bramble-river-jetty",
       "status": "canonical"
     },
     {

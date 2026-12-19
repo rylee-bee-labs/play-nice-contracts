@@ -63,6 +63,7 @@ APIs, CLIs, web UIs, rooms: plain words, one truth for people and machines, setu
 | `plain-language` | Plain Language | 2.1.1 | canonical | Words are part of every surface, so they get the same care as the rest: honest, short, and actionable. |
 | `room` | Room | 2.2.0 | canonical | Many small independent backends can share one front door only if each serves the same few endpoints with the same honest shapes. |
 | `setup-checks-itself` | Setup Checks Itself | 1.0.0 | canonical | A setup that ends in "should work now" is a guess, so every setup offers a real check the person can run on the spot. |
+| `speed-budget` | Speed Budget | 1.0.0 | canonical | A screen that is slow on an older or cheaper device shuts out the people holding one, so every screen has a written speed budget, measured on a named device and checked on every change. |
 | `web-ui` | Web UI | 2.0.1 | canonical | The web UI is one view of the same truth the API and CLI show: honest about state, usable by everyone, and never the only way in. |
 
 ## Sites

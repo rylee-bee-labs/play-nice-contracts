@@ -4,7 +4,7 @@
 
 APIs, CLIs, web UIs, rooms: plain words, one truth for people and machines, setups that check themselves.
 
-9 contracts, each in short with the headlines of the rules it marks MUST. This card only routes: **read the full contract** (each title links to it) before you rely on a rule. It is generated from the contracts. Nothing in a pack may go below [the floor](../everyone/FLOOR.md). All packs: [the index](../../CONTRACT_INDEX.md).
+10 contracts, each in short with the headlines of the rules it marks MUST. This card only routes: **read the full contract** (each title links to it) before you rely on a rule. It is generated from the contracts. Nothing in a pack may go below [the floor](../everyone/FLOOR.md). All packs: [the index](../../CONTRACT_INDEX.md).
 
 | Contract | ID | Version | Rules marked MUST |
 |---|---|---|---|
@@ -16,6 +16,7 @@ APIs, CLIs, web UIs, rooms: plain words, one truth for people and machines, setu
 | [Plain Language](PLAIN_LANGUAGE.md) | `plain-language` | 2.1.1 | 9 of 12 |
 | [Room](ROOM.md) | `room` | 2.2.0 | 14 of 15 |
 | [Setup Checks Itself](SETUP_CHECKS_ITSELF.md) | `setup-checks-itself` | 1.0.0 | 7 of 8 |
+| [Speed Budget](SPEED_BUDGET.md) | `speed-budget` | 1.0.0 | 7 of 7 |
 | [Web UI](WEB_UI.md) | `web-ui` | 2.0.1 | 9 of 10 |
 
 ## API
@@ -169,6 +170,22 @@ Rules marked MUST, in short ([all the rules](SETUP_CHECKS_ITSELF.md#rules)):
 - **5.** A failed check names the fix…
 - **6.** Settings the setup needs are offered in the screen or command itself
 - **8.** The same check works machine-side (`--json` or API)…
+
+## Speed Budget
+
+`speed-budget` · version 1.0.0 · canonical · [full text](SPEED_BUDGET.md)
+
+Every screen a person waits on has a written speed budget: how soon the main view is useful, how fast input answers, and how steady the frames are. Each number says where it was measured: a named device, or a proxy that says it is a proxy. A check fails when a change goes over budget.
+
+Rules marked MUST, in short ([all the rules](SPEED_BUDGET.md#rules)):
+
+- **1.** Each project records its speed budget in one file, `.project/budgets.json` (Machine notes)
+- **2.** Every number says where it was measured
+- **3.** First useful view
+- **4.** Input response
+- **5.** Frame time
+- **6.** A check catches regressions
+- **7.** Keep four things apart
 
 ## Web UI
 
