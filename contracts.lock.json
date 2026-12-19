@@ -6,10 +6,10 @@
   "contracts": [
     {
       "id": "accessibility",
-      "version": "2.1.0",
+      "version": "2.2.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "9c490e3497cd3936a85d27ec5144045c2cd837b1632a770a9e87ff427f35b548",
-      "receipt": "gable-fable-sail",
+      "sha256": "0c0b5a466bb2af679de8a4c7a56d3f97fe6924c61af3af5b658eee5cc9d0fe08",
+      "receipt": "aster-tundra-dovetail",
       "status": "canonical"
     },
     {

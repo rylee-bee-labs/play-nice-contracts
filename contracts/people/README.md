@@ -8,7 +8,7 @@ Anything a person uses: attention, accessibility, sensory safety, depth, themes.
 
 | Contract | ID | Version | Rules marked MUST |
 |---|---|---|---|
-| [Accessibility](ACCESSIBILITY.md) | `accessibility` | 2.1.0 | none of 19 |
+| [Accessibility](ACCESSIBILITY.md) | `accessibility` | 2.2.0 | none of 22 |
 | [Affordability](AFFORDABILITY.md) | `affordability` | 1.0.0 | none of 5 |
 | [Attention and Quiet](ATTENTION_AND_QUIET.md) | `attention-and-quiet` | 2.0.0 | none of 14 |
 | [Depth on Demand](DEPTH_ON_DEMAND.md) | `depth-on-demand` | 2.1.0 | none of 14 |
@@ -19,7 +19,7 @@ Anything a person uses: attention, accessibility, sensory safety, depth, themes.
 
 ## Accessibility
 
-`accessibility` · version 2.1.0 · canonical · [full text](ACCESSIBILITY.md)
+`accessibility` · version 2.2.0 · canonical · [full text](ACCESSIBILITY.md)
 
 The default product already works for different vision, movement and assistive technology. Preferences may add comfort; nothing may drop below this floor (see the floor, rule 14).
 
@@ -44,6 +44,9 @@ Its rules in short (it marks none MUST) ([all the rules](ACCESSIBILITY.md#rules)
 - **17.** Safe areas respected.
 - **18.** Phone to TV.
 - **19.** Touch, pointer and keyboard.
+- **20.** Pictures have words.
+- **21.** Captions and descriptions.
+- **22.** Contrast at least the minimum.
 
 ## Affordability
 
