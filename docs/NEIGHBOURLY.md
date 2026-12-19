@@ -205,9 +205,9 @@ medication or symptom in shared material.
 (never strip TLS verification); [floor](../contracts/everyone/FLOOR.md#rules) 11
 and 16.
 
-**Gap, not drafted:** collecting only what the core use needs, and asking before
-collecting anything personal. No contract says either yet, so this page does not
-promise them.
+**Gap:** collecting only what the core use needs, and asking before collecting
+anything more. Drafted as [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules)
+12 "Collect only what the core use needs".
 
 </div>
 

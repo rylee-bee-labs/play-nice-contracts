@@ -94,7 +94,7 @@ Identity and roles, secrets and data, public and private.
 |---|---|---|---|---|
 | `identity-and-roles` | Identity and Roles | 2.0.2 | canonical | One contract for who someone is and what they may do — identity proved with current evidence, access decided with named permissions, every grant bounded, dated and revocable. |
 | `public-and-private` | Public and Private | 2.0.0 | canonical | A repository that is public now or later is held to the public standard today, and canary tests — not intentions — enforce that boundary. |
-| `secrets-and-data` | Secrets and Data | 2.0.0 | canonical | Secret values live only in secret storage, every record carries a class that decides where it may appear, and both are enforced by structure and tests, not by memory. |
+| `secrets-and-data` | Secrets and Data | 2.1.0 | canonical | Secret values live only in secret storage, every record carries a class that decides where it may appear, and both are enforced by structure and tests, not by memory. |
 
 ## Old names
 

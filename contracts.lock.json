@@ -254,10 +254,10 @@
     },
     {
       "id": "secrets-and-data",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/access/SECRETS_AND_DATA.md",
-      "sha256": "b472e81dbabd5ea56ff5cc2d15c00aeff14dbd5d638d91b588874ce2d6268950",
-      "receipt": "quiet-cedar-satchel",
+      "sha256": "c9be0dd590890e92459f61af6450f8ceeb790c0f2c86a17e47966c59140799bd",
+      "receipt": "timber-bramble-gatehouse",
       "status": "canonical"
     },
     {
