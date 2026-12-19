@@ -6,10 +6,10 @@
   "contracts": [
     {
       "id": "accessibility",
-      "version": "2.0.2",
+      "version": "2.1.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "a8c9bdcba0e90f6dbf78b2b22693441771d826f0fff370b516fcf7c8e9c6a351",
-      "receipt": "slate-porch-kestrel",
+      "sha256": "9cff90d1bcc3babfa1c3118ef7cd9ba04fc9ec04b074809032f66a6c31a2bd7e",
+      "receipt": "gable-fable-sail",
       "status": "canonical"
     },
     {
