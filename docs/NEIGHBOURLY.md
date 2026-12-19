@@ -154,7 +154,7 @@ and [affordability](../contracts/people/AFFORDABILITY.md#rules) 3 "Light on data
 ### VII. Liberty, Equality, Interoperability
 
 **Means:** your things are yours. Open, versioned interfaces; you can leave and
-take everything with you.
+take everything of yours with you (secrets go as references, never as values).
 
 **Held by:** [ownership and portability](../contracts/everyone/OWNERSHIP_AND_PORTABILITY.md#rules)
 1, 2, 5 and 9 "Leaving is a documented operation";
@@ -186,9 +186,10 @@ only because someone promised or a box was ticked. Every record gets a class whe
 it is written, and screens, logs, exports and model context follow that class on
 their own. One person's private material is absent from everyone else's data,
 administrators included. Secrets stay in secret storage, scans keep them out of
-tracked files, and a leaked one is revoked and rotated first. Being inside the
+tracked text, and a leaked one is revoked and rotated first. Being inside the
 network is not proof of who you are; risky actions need fresh proof, and every
-grant is named, bounded and expiring. Health history stays personal.
+grant is named, bounded and expiring. Health history stays personal: no diagnosis,
+medication or symptom in shared material.
 
 **Held by:** [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules) 1,
 3 to 9, and 11 "Prove the classes by test";
@@ -324,7 +325,7 @@ a ladder, and none stands in for another:
 | **Person check**: a human check a contract names, such as the "turn-it test", by anyone with the device in hand | Can a person finish this, on this device, this way? | How it is for someone who relies on it every day. |
 | **A report from someone it is for** | Does it work for them, with their body, devices and settings? | That it works for everyone with similar needs. |
 
-Record each kind in its own place, saying what ran, who or what ran it, and when;
+Record each kind in its own place, saying what ran, whether a person or a machine ran it, and when;
 a pass in one is never written as a pass in another
 ([speed budget 7](../contracts/surfaces/SPEED_BUDGET.md#rules);
 [testing and evidence](../contracts/work/TESTING_AND_EVIDENCE.md#rules) 6, 7

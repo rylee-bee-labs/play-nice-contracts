@@ -13,8 +13,8 @@ show it. Nothing here is a new report: the pilot adds three rows to the offer re
 
 ## The picks
 
-**DECIDED (owner, 2026-12-19): the portfolio front door and Spool.** Her answer on the decision card at 11:01 CST
-(Project Home decision 845) was "Portfolio front door + Spool", the recommended option. Alternatives not chosen:
+**DECIDED (owner, 2026-12-19): the portfolio front door and Spool.** The owner's answer on the decision card
+was "Portfolio front door + Spool", the recommended option. Alternatives not chosen:
 
 - Project Home and Epoch, the other option on the same card.
 - The story reader and a private game prototype, suggested by a reviewer.
@@ -26,7 +26,7 @@ show it. Nothing here is a new report: the pilot adds three rows to the offer re
   for WCAG 2.2 A and AA at desktop and phone size (`tests/a11y.mjs`), a proxy, not a conformance check.
 - Not measured yet: speed on a named slow device; safe areas and orientation (only the comics player's CSS
   mentions them).
-- Why not Project Home: it is used every day, but it is private and on the home network, so the affordability
+- Why not Project Home: it is used every day, but it is private, so the affordability
   rule would test less there.
 
 **Game: Spool** (`felt-rpg`, `play/spool-first-block/`, main at `0946957`).
@@ -63,7 +63,8 @@ checked from this one: re-run each named command at the commit named before reco
    slowed-down desktop is a proxy, never "an old phone".
 4. The owner is not asked to test, and neither is any player or visitor. The human checks the draft rules name
    need a person with the device in hand, and any helper can do them; if nobody does, the row says NOT RUN. If a
-   player or visitor tells us something, it goes in the receipt as their report, about their own experience.
+   player or visitor tells us something, it goes in the receipt as their report, about their own experience, with the
+   engineering lesson kept and the personal reason dropped (public and private 9).
 
 ## How we know it worked
 
