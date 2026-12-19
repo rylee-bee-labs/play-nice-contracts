@@ -372,7 +372,7 @@ drafted, not yet adopted.
 | Headings in order, landmarks, skip link (5) | 1.3.1 Info and Relationships (A); 2.4.1 Bypass Blocks (A) | Stricter: no heading level skipped | Machine: the axe-class scan, for part of it. |
 | Real names and labels (6) | 4.1.2 Name, Role, Value (A); 3.3.2 Labels or Instructions (A) | Same aim; native controls preferred | Machine: the axe-class scan, for part of it. |
 | Errors explain (7) | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | Wider: also says what still works | None named yet. |
-| 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px wide, and at a wide 16:9 viewport with room view or 200% zoom on. Person: real-browser zoom, a human check ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). |
+| 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px wide, and at a wide 16:9 viewport with room view or 200% zoom on. Rule 8's gate: a machine runs the release build in a real browser at 640 and 320 CSS px ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes); [testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). Person: none required; a report is welcome as an invited check. |
 | Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum"; forced colours is a system mode, with no criterion named here | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
 | No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run (partly covers rule 13; no check named for rule 13). Person: "switch-hands check" (rule 19). |
 | Any way up (16) | 1.3.4 Orientation (AA) | Same aim, with the reason beside any lock | Machine: rule 16's browser test and source search. Person: "turn-it test". |
@@ -464,8 +464,9 @@ criterion numbers, names and levels in the targets table were written without a
 fresh read; check them against the Recommendation before this page is published.
 
 Rule numbers and quoted rule titles were checked on 2026-12-19 against the
-contracts on the branch `draft/neighbourly-1219`: main at a96afbce plus the three
-draft changes (speed budget, affordability, accessibility 16 to 19).
+contracts on the branch `draft/neighbourly-1219`: main at a96afbce plus the draft
+changes (speed budget, affordability, accessibility 16 to 19 and its zoom-gate
+note, secrets and data 12, working together 16, testing and evidence 12).
 
 The articles are kept whole when printed from a renderer that keeps inline
 styles. GitHub strips them, so a print from GitHub may split an article across
