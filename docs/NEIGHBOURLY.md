@@ -8,7 +8,7 @@
 > yet. Add the owner's original here, with its alt text. Do not redraw or generate
 > a stand-in.
 
-<p align="center"><img src="images/neighbourly/motto-badge.jpg" alt="Motto badge in embroidered felt on purple: a smiling bee in a gold crown sits on a stack of books under rainbows, a crescent moon and stars, among a film reel, a spool of thread, a clapperboard, a paintbrush, a mug and a game controller. Round the border: Lepidum Sine Necessitate, Mire Rigorosum." width="200"></p>
+<p align="center"><img src="images/neighbourly/motto-badge.jpg" alt="Motto badge in embroidered felt on purple: a smiling bee in a gold crown sits on a stack of books under rainbows, a crescent moon and stars, among a film reel, a spool of thread, a clapperboard, a paintbrush, a mug and a game controller." width="200"></p>
 
 > *Lepidum sine necessitate, mire rigorosum.*<br>
 > Unnecessarily charming. Surprisingly rigorous.
@@ -55,11 +55,13 @@ written by Sins Invalid and first posted on 17 September 2015.¹
 
 ### I. Democracy Demands Accessibility
 
-**Means:** everyone can use it, by keyboard, screen reader, zoom, switch or touch.
+**Means:** everyone can use it, by keyboard, screen reader, zoom or touch. Switch
+access is not named in the rules; it rides on keyboard and touch (accessibility 1
+and 19).
 
 **Held by:** [floor 14](../contracts/everyone/FLOOR.md#rules) "Everyone can use it";
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules), including
-44×44 px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
+44×44 CSS px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
 
 **WCAG:** no conformance claim. [Accessibility targets, criterion by
 criterion](#accessibility-targets-criterion-by-criterion) lists the WCAG 2.2
@@ -283,6 +285,11 @@ report is authoritative about their own experience: if it does not work for them
 it does not work for them. It is never assumed, inferred or written for them, and
 it is not proof that the thing works for everyone else.
 
+**Held by:** [floor 7](../contracts/everyone/FLOOR.md#rules);
+[truth and evidence](../contracts/everyone/TRUTH_AND_EVIDENCE.md#rules) 1 and 3.
+**Gap, not drafted:** no rule requires the people a feature is for to take part
+in judging it.
+
 </div>
 
 Nobody is required to test: asking is an invitation, and "no" is a full answer.
@@ -291,7 +298,12 @@ by any helper with the device in hand (machine notes of
 [accessibility](../contracts/people/ACCESSIBILITY.md#machine-notes),
 [affordability](../contracts/people/AFFORDABILITY.md#machine-notes) and
 [speed budget](../contracts/surfaces/SPEED_BUDGET.md#machine-notes)), and a check
-nobody ran is recorded as not run.
+nobody ran is recorded as not run. One gate is stricter:
+[accessibility 8](../contracts/people/ACCESSIBILITY.md#rules) makes the
+real-browser 200% zoom check a release gate for web UIs, and
+[testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules) says a
+human check a contract demands still happens. No person is required to run it; a
+release that has not run it has not passed that gate.
 
 <div markdown="1" style="break-inside: avoid">
 
@@ -338,7 +350,8 @@ the contracts name for it. A result is written as "checked against SC 1.3.4 on
 ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
 Where ours is stricter, it stays stricter. Rule numbers are
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules) unless marked
-[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules).
+[sensory safety](../contracts/people/SENSORY_SAFETY.md#rules). Rules 16 to 19 are
+drafted, not yet adopted.
 
 </div>
 
@@ -352,7 +365,7 @@ Where ours is stricter, it stays stricter. Rule numbers are
 | Real names and labels (6) | 4.1.2 Name, Role, Value (A); 3.3.2 Labels or Instructions (A) | Same aim; native controls preferred | Machine: the axe-class scan, for part of it. |
 | Errors explain (7) | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | Wider: also says what still works | None named yet. |
 | 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px and zoomed. Person: real-browser zoom, a human check ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). |
-| Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum" | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
+| Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum"; forced colours is a system mode, with no criterion named here | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
 | No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run. Person: "switch-hands check". |
 | Any way up (16) | 1.3.4 Orientation (AA) | Same aim, with the reason beside any lock | Machine: rule 16's browser test and source search. Person: "turn-it test". |
 | Touch, pointer and keyboard, switching partway (19) | 2.5.6 Concurrent Input Mechanisms (AAA) | Aims at an AAA criterion | Machine: rule 19's three-way run. Person: "switch-hands check". |
@@ -409,7 +422,7 @@ the change goes through the usual review: knowing how is not permission
 
 *The revolution will be keyboard navigable.*
 
-<p align="center"><img src="images/neighbourly/wax-seal.jpg" alt="Wax seal in deep red wax, pressed in gold: a crowned bee with spread wings between two laurel branches, under a star. Round the edge: Per Facetiam Ad Astra." width="160"></p>
+<p align="center"><img src="images/neighbourly/wax-seal.jpg" alt="Wax seal in deep red wax, pressed in gold: a crowned bee with spread wings between two laurel branches, under a star." width="160"></p>
 
 <p align="center"><em>Per facetiam ad astra.</em><br>Through whimsy, to the stars.</p>
 
@@ -421,8 +434,8 @@ the change goes through the usual review: knowing how is not permission
 
 The motto badge and wax seal were made for the estate on 2026-12-18 with ChatGPT
 and picked by the owner; the inscriptions are playful estate Latin, kept exactly.
-Each picture has alt text that describes it and gives its inscription, and the
-same words are written out beside it. *Lepidum* has good company: Catullus opens
+Each picture has alt text that describes it, and its inscription is written out
+beside it. *Lepidum* has good company: Catullus opens
 his first poem by offering a *lepidum novum libellum*, a charming new little book.
 *Per facetiam ad astra* plays on the old motto *per aspera ad astra*, through
 hardships to the stars.
