@@ -306,10 +306,12 @@ done by any helper with the device in hand; the machine notes of
 [speed budget](../contracts/surfaces/SPEED_BUDGET.md#machine-notes) list them, and a
 check nobody ran is recorded as not run. One gate is stricter:
 [accessibility 8](../contracts/people/ACCESSIBILITY.md#rules) makes the
-real-browser 200% zoom check a release gate for web UIs, and
-[testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules) says a
-human check a contract demands still happens. No person is required to run it; a
-release that has not run it has not passed that gate.
+real-browser 200% zoom check a release gate for web UIs. A machine runs it, so
+no person has to: a browser test on the release build, recorded with the
+release, as the [accessibility machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)
+describe. [Testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)
+is drafted to say that run is the gate. A release that has not run it has not
+passed that gate.
 
 <div markdown="1" style="break-inside: avoid">
 

@@ -8,7 +8,7 @@
       "id": "accessibility",
       "version": "2.1.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "6da71a9ba0ad9c19040418236a4b4713a7e9473ace28fa0fc5f2341f88c82fe8",
+      "sha256": "e05eb19ba939dd643deef3a76f9d505da9daf32fef15d680215e066789fd2bef",
       "receipt": "gable-fable-sail",
       "status": "canonical"
     },
@@ -294,10 +294,10 @@
     },
     {
       "id": "testing-and-evidence",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/work/TESTING_AND_EVIDENCE.md",
-      "sha256": "e89937b8a5cbe5a652460598bb1872d762ff2fa927d4c37544353e39cd09a95a",
-      "receipt": "hearth-anvil-tamarack",
+      "sha256": "db0c9d64b1703d866872512a58f11dfeed2c9631bc4b9398f31d8530b93166ee",
+      "receipt": "fable-clover-sable",
       "status": "canonical"
     },
     {

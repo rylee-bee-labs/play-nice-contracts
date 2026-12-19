@@ -129,7 +129,13 @@ into the default they serve everyone at once; bolted on later as a separate
 - Accessibility semantics (motion, contrast, text scale, target size) are
   core-owned state or schema; a theme consumes them and never owns them.
 - Automated scans are proxies; the real-browser zoom/reflow check stays a
-  release gate for web UIs.
+  release gate for web UIs. A machine runs it, so no person has to: a
+  browser test on the release build opens the main screens at 640 CSS px
+  wide (a 1280 px window at 200% zoom) and at 320 CSS px (SC 1.4.10), and
+  fails on page-level sideways scroll, a control outside the viewport, or
+  text cut off by its box. The result is recorded with the release. A
+  person's own report on zoom is welcome as an invited check, recorded
+  apart (working-together, rule 16).
 - Rule 3's 44×44 CSS px is stricter than WCAG 2.2 SC 2.5.8 (24×24 CSS px,
   level AA). It uses the size of SC 2.5.5 (level AAA) without that
   criterion's exceptions. It stays 44; a lower outside minimum never

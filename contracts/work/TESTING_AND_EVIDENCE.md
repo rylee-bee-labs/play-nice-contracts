@@ -1,7 +1,7 @@
 ---
 contract_id: testing-and-evidence
 title: Testing and Evidence
-version: 2.0.0
+version: 2.1.0
 status: canonical
 layer: work
 applies: [agents, automation, ci, tools, services]
@@ -9,7 +9,7 @@ triggers: [test, tests, testing, verify, verification, evidence, ci check, relea
 rationale: Every "it works" is a claim with a grade and a command behind it, and the ordinary path should need no model at all.
 ---
 
-<!-- contract-receipt: hearth-anvil-tamarack -->
+<!-- contract-receipt: fable-clover-sable -->
 
 # Testing and Evidence
 
@@ -59,9 +59,12 @@ a job needs a model. Reporting what you saw is the floor's job (rule
     after merge (see bounded-work).
 11. Flaky tests are defects: fix them, quarantine them with a written
     reason, or delete them. Never train everyone to ignore red.
-12. Automated accessibility and browser checks are proxies. Where a
-    contract demands a human check — real zoom, real screen reader —
-    the human check still happens.
+12. Automated accessibility and browser checks are proxies for a
+    person's experience, and are reported as machine results. Where a
+    contract demands a human check — a real screen reader, say — the
+    human check still happens. Where a contract makes a machine-run
+    check in a real browser its gate, such as accessibility's 200% zoom
+    check, that run is the gate and no person has to repeat it.
 13. Repeating a deterministic run must produce the same output. AI
     output that becomes durable truth is stored with provenance (see
     provenance-and-audit).

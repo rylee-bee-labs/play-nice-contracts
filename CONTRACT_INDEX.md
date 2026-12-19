@@ -33,7 +33,7 @@ AI agents and anyone doing the work: bounded work, handoffs, testing, git, proof
 | `observability` | Observability | 2.0.0 | canonical | Logs and status surfaces exist so the next person or agent can diagnose a failure without reverse engineering it or leaking secrets while doing so. |
 | `orchestration` | Orchestration | 2.0.0 | canonical | Splitting work between people and agents only works when each role, each work packet, and each check is explicit. |
 | `search-before-building` | Search Before Building | 2.0.0 | canonical | New things are easy to add and hard to remove, so an existing thing that already owns the job beats a new parallel one. |
-| `testing-and-evidence` | Testing and Evidence | 2.0.0 | canonical | Every "it works" is a claim with a grade and a command behind it, and the ordinary path should need no model at all. |
+| `testing-and-evidence` | Testing and Evidence | 2.1.0 | canonical | Every "it works" is a claim with a grade and a command behind it, and the ordinary path should need no model at all. |
 
 ## People
 
