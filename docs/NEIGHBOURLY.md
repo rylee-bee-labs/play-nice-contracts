@@ -199,29 +199,47 @@ to use", 2 "Works on an older phone", 3 "Light on data", 4 "No forced upgrade" a
 ## Nothing About Us Without Us
 
 The people a feature is for take part in judging it. A disabled person's own
-report is the strongest evidence we have, and it is never assumed, inferred or
-written for them. Nobody is required to test: asking is an invitation, and "no" is
-a full answer.
+report is authoritative about their own experience: if it does not work for them,
+it does not work for them. It is never assumed, inferred or written for them, and
+it is not proof that the thing works for everyone else.
+
+Nobody is required to test: asking is an invitation, and "no" is a full answer.
+That includes the project owner. The human checks the contracts name can be done
+by any helper with the device in hand (machine notes of
+[accessibility](../contracts/people/ACCESSIBILITY.md#machine-notes),
+[affordability](../contracts/people/AFFORDABILITY.md#machine-notes) and
+[speed budget](../contracts/surfaces/SPEED_BUDGET.md#machine-notes)), and a check
+nobody ran is recorded as not run.
 
 ## The Burden of Proof
 
-Every claim says how far it got. Five steps, kept apart:
+Every claim says what it rests on, and "unknown" is a fine answer
+([floor 1](../contracts/everyone/FLOOR.md#rules)). *Intended* (someone meant it)
+and *implemented* (the code exists) say what exists; neither says it works.
 
-1. **Intended**: someone meant it.
-2. **Implemented**: the code exists.
-3. **Checked by a machine**: an automated check ran on this build (say which).
-4. **Checked by a person**: a named human check ran (say who and how).
-5. **Reported by the people it is for**: someone it serves said it works for them.
+Three kinds of evidence answer different questions. They sit side by side, not on
+a ladder, and none stands in for another:
 
-"Unknown" is a fine answer. An automated pass is not accessibility: scans are
-proxies ([accessibility, machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)).
-A throttled desktop is not a cheap phone: label proxies. Grades follow
-[testing and evidence](../contracts/work/TESTING_AND_EVIDENCE.md#rules) 6 and 7
-and [floor 7](../contracts/everyone/FLOOR.md#rules).
+| Kind | It answers | It cannot show |
+|---|---|---|
+| **Machine check**: an automated test on a named build, often a proxy such as a scan or a throttled desktop | Did this build pass this test? Did it get worse? | That a person can use it. A scan is not accessibility, and a throttled desktop is not a cheap phone. |
+| **Person check**: a human check a contract names, such as the "turn-it test", by anyone with the device in hand | Can a person finish this, on this device, this way? | How it is for someone who relies on it every day. |
+| **A report from someone it is for** | Does it work for them, with their body, devices and settings? | That it works for everyone with similar needs. |
 
-No new report. A project shows these steps in the receipt it already writes. Each
-article that applies gets one cheap automated check and one named human check;
-anything not run says "not run".
+Record each kind in its own place, saying what ran, who or what ran it, and when;
+a pass in one is never written as a pass in another
+([speed budget 7](../contracts/surfaces/SPEED_BUDGET.md#rules);
+[testing and evidence](../contracts/work/TESTING_AND_EVIDENCE.md#rules) 6, 7
+and 12; [floor 7](../contracts/everyone/FLOOR.md#rules)).
+
+Checks come from the contracts each article links to; this page adds none. If a
+named check genuinely does not apply, write "not applicable" and the reason: the
+"busy-scene watch" on a page where nothing moves
+([speed budget 5](../contracts/surfaces/SPEED_BUDGET.md#rules) is for moving
+content), or a machine check for whether a drawing treats a body with care
+(Article V). Do not invent a check to fill a column. A check that applies but did
+not run says "not run", and the claim it would support waits. No new report: a
+project records these in the receipt it already writes.
 
 ## Exceptions
 
