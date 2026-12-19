@@ -1,7 +1,7 @@
 {
   "schema": "play-nice/lock-v1",
   "generated_from": {
-    "contract_count": 42
+    "contract_count": 43
   },
   "contracts": [
     {
@@ -10,6 +10,14 @@
       "path": "contracts/people/ACCESSIBILITY.md",
       "sha256": "9cff90d1bcc3babfa1c3118ef7cd9ba04fc9ec04b074809032f66a6c31a2bd7e",
       "receipt": "gable-fable-sail",
+      "status": "canonical"
+    },
+    {
+      "id": "affordability",
+      "version": "1.0.0",
+      "path": "contracts/people/AFFORDABILITY.md",
+      "sha256": "0276e5791e341425594d414a3979428c10cdecdb3dc0f3f9bcfd11527a89feec",
+      "receipt": "prairie-fern-quay",
       "status": "canonical"
     },
     {

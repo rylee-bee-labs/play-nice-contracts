@@ -4,11 +4,12 @@
 
 Anything a person uses: attention, accessibility, sensory safety, depth, themes.
 
-7 contracts, each in short with the headlines of the rules it marks MUST. This card only routes: **read the full contract** (each title links to it) before you rely on a rule. It is generated from the contracts. Nothing in a pack may go below [the floor](../everyone/FLOOR.md). All packs: [the index](../../CONTRACT_INDEX.md).
+8 contracts, each in short with the headlines of the rules it marks MUST. This card only routes: **read the full contract** (each title links to it) before you rely on a rule. It is generated from the contracts. Nothing in a pack may go below [the floor](../everyone/FLOOR.md). All packs: [the index](../../CONTRACT_INDEX.md).
 
 | Contract | ID | Version | Rules marked MUST |
 |---|---|---|---|
 | [Accessibility](ACCESSIBILITY.md) | `accessibility` | 2.1.0 | none of 19 |
+| [Affordability](AFFORDABILITY.md) | `affordability` | 1.0.0 | none of 5 |
 | [Attention and Quiet](ATTENTION_AND_QUIET.md) | `attention-and-quiet` | 2.0.0 | none of 14 |
 | [Depth on Demand](DEPTH_ON_DEMAND.md) | `depth-on-demand` | 2.1.0 | none of 14 |
 | [Human Reliability](HUMAN_RELIABILITY.md) | `human-reliability` | 2.0.0 | none of 8 |
@@ -43,6 +44,20 @@ Its rules in short (it marks none MUST) ([all the rules](ACCESSIBILITY.md#rules)
 - **17.** Safe areas respected.
 - **18.** Phone to TV.
 - **19.** Touch, pointer and keyboard.
+
+## Affordability
+
+`affordability` · version 1.0.0 · canonical · [full text](AFFORDABILITY.md)
+
+The core use works without paying, on a phone about five years old, and on slow or metered data. An update never takes the core away. Anything it costs the person, in money, devices or data, is said before they commit.
+
+Its rules in short (it marks none MUST) ([all the rules](AFFORDABILITY.md#rules)):
+
+- **1.** The core is free to use.
+- **2.** Works on an older phone.
+- **3.** Light on data.
+- **4.** No forced upgrade.
+- **5.** Costs said up front.
 
 ## Attention and Quiet
 
