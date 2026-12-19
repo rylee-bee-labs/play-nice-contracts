@@ -261,8 +261,8 @@ said it would.
   on top of the core, never inside it, and their cost in money, devices or data is
   said before anyone commits.
 - **No forced upgrade, no quiet exclusion.** An update never moves the core behind
-  a payment. Dropping an old device or browser is a recorded decision, told to the
-  people using it first.
+  a payment. Dropping a device or browser the reference phone stands for is a
+  recorded decision, told to the people using it first.
 - **Scope.** Sites, web apps, browser games, film players and tools people
   install. The phone and data rules skip command-line tools, and an API counts
   through the screen that calls it. The project's own costs are not covered, and
