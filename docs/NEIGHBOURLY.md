@@ -157,11 +157,14 @@ people" and 12; [what, why, next](../contracts/people/WHAT_WHY_NEXT.md#rules);
 ### XI. Every Wrong Turn Has a Way Home *(new)*
 
 **Means:** mistakes are safe. Work is saved as you go, errors say what to do next,
-and there is an undo or a way back.
+and there is an undo or a way back wherever one is practical. When a change truly
+cannot be undone, it says so plainly, and why, before you make it.
 **Held by:** [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 7 "Errors
 explain" and 12; [attention and quiet](../contracts/people/ATTENTION_AND_QUIET.md#rules)
 10 "Progress persists as it happens" and 11 "Leaving is always safe";
-[recovery and history](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules) 1 to 4.
+[recovery and history](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules) 1 to 4
+(1 asks for a way back "where practical"; 3 covers a change that truly can't be
+undone) and 6 "Recovery is for newcomers".
 
 ### XII. The Door Swings Both Ways *(new)*
 
@@ -283,15 +286,29 @@ Obscured (Minimum), 3.3.7 Redundant Entry and 3.3.8 Accessible Authentication
 
 ## Exceptions
 
-Written down, with the reason, an owner and a date to look again. An exception
-never lowers the floor
-([themes 10](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules) "The floor is
-structural"; [accessibility 15](../contracts/people/ACCESSIBILITY.md#rules)).
+The contracts already say where an exception may exist and how it is kept: an
+orientation lock with its reason beside it
+([accessibility 16](../contracts/people/ACCESSIBILITY.md#rules)), a dropped device
+by a recorded decision told to people first
+([affordability 4](../contracts/people/AFFORDABILITY.md#rules)), a raised speed
+budget with its reason ([speed budget 6](../contracts/surfaces/SPEED_BUDGET.md#rules)),
+a required provider written down
+([capabilities, not vendors 8](../contracts/integration/CAPABILITIES_NOT_VENDORS.md#rules)),
+and a change that truly can't be undone, said and justified first
+([recovery and history 3](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules)).
+Write each one down with the reason, an owner and a date to look again. No
+exception breaks a layer above it, and the floor is the top
+([themes 1](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules) "One authority
+stack"); no preference can lower it
+([themes 10](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules);
+[accessibility 15](../contracts/people/ACCESSIBILITY.md#rules)).
 
 ## The Right of Peaceful Refactoring
 
-Anyone may make working code simpler or faster without changing what it does, if
-they show it still does the same thing, measured against its own noise.
+Anyone may offer to make working code simpler or faster without changing what it
+does. They show it still does the same thing, measured against its own noise, and
+the change goes through the usual review: knowing how is not permission
+([floor 5](../contracts/everyone/FLOOR.md#rules)).
 
 ## Motto
 
