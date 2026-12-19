@@ -17,7 +17,7 @@ All participants: truth, status words, asking, working together, recovery, owner
 | `recovery-and-history` | Recovery and History | 2.0.0 | canonical | Mistakes and failures happen, so risky changes need a tested way back and every meaningful change needs a record of who, when, and why. |
 | `status-and-state` | Status and State | 2.1.0 | canonical | One shared status vocabulary and honest errors let people and machines tell broken from not-set-up from not-checked without guessing. |
 | `truth-and-evidence` | Truth and Evidence | 2.0.0 | canonical | Confident reports drift from reality, so every claim needs its evidence and every unchecked belief needs a cheap test before it can steer work. |
-| `working-together` | Working Together | 2.0.0 | canonical | Cooperation lasts when work is offered and agreed rather than imposed, contributions are right-sized, and criticism points at a repair. |
+| `working-together` | Working Together | 2.1.0 | canonical | Cooperation lasts when work is offered and agreed rather than imposed, contributions are right-sized, and criticism points at a repair. |
 
 ## Agents and work
 
@@ -33,7 +33,7 @@ AI agents and anyone doing the work: bounded work, handoffs, testing, git, proof
 | `observability` | Observability | 2.0.0 | canonical | Logs and status surfaces exist so the next person or agent can diagnose a failure without reverse engineering it or leaking secrets while doing so. |
 | `orchestration` | Orchestration | 2.0.0 | canonical | Splitting work between people and agents only works when each role, each work packet, and each check is explicit. |
 | `search-before-building` | Search Before Building | 2.0.0 | canonical | New things are easy to add and hard to remove, so an existing thing that already owns the job beats a new parallel one. |
-| `testing-and-evidence` | Testing and Evidence | 2.0.0 | canonical | Every "it works" is a claim with a grade and a command behind it, and the ordinary path should need no model at all. |
+| `testing-and-evidence` | Testing and Evidence | 2.1.0 | canonical | Every "it works" is a claim with a grade and a command behind it, and the ordinary path should need no model at all. |
 
 ## People
 
@@ -41,7 +41,8 @@ Anything a person uses: attention, accessibility, sensory safety, depth, themes.
 
 | ID | Title | Ver | Status | Purpose |
 |---|---|---|---|---|
-| `accessibility` | Accessibility | 2.0.2 | canonical | The default product already works for people with different vision, motor control and assistive technology; preferences may add comfort but never lower the floor. |
+| `accessibility` | Accessibility | 2.1.0 | canonical | The default product already works for people with different vision, motor control and assistive technology; preferences may add comfort but never lower the floor. |
+| `affordability` | Affordability | 1.0.0 | canonical | Money, a newer device or a big data plan should not decide who can use the core of a thing, and any cost to the person is said before they commit. |
 | `attention-and-quiet` | Attention and Quiet | 2.0.0 | canonical | A person's attention is borrowed, not owned; healthy systems spend almost none of it, and pausing and coming back is designed for, not suffered. |
 | `depth-on-demand` | Depth on Demand | 2.1.0 | canonical | Useful complexity is kept, not deleted; it is organized so a beginner has a clear path and an expert can drill all the way down. |
 | `human-reliability` | Human Reliability | 2.0.0 | canonical | A system must stay safe and understandable when the person using it is tired, interrupted or new, not only at their best. |
@@ -63,6 +64,7 @@ APIs, CLIs, web UIs, rooms: plain words, one truth for people and machines, setu
 | `plain-language` | Plain Language | 2.1.1 | canonical | Words are part of every surface, so they get the same care as the rest: honest, short, and actionable. |
 | `room` | Room | 2.2.0 | canonical | Many small independent backends can share one front door only if each serves the same few endpoints with the same honest shapes. |
 | `setup-checks-itself` | Setup Checks Itself | 1.0.0 | canonical | A setup that ends in "should work now" is a guess, so every setup offers a real check the person can run on the spot. |
+| `speed-budget` | Speed Budget | 1.0.0 | canonical | A screen that is slow on an older or cheaper device shuts out the people holding one, so every screen has a written speed budget, measured on a named device and checked on every change. |
 | `web-ui` | Web UI | 2.0.1 | canonical | The web UI is one view of the same truth the API and CLI show: honest about state, usable by everyone, and never the only way in. |
 
 ## Sites
@@ -92,7 +94,7 @@ Identity and roles, secrets and data, public and private.
 |---|---|---|---|---|
 | `identity-and-roles` | Identity and Roles | 2.0.2 | canonical | One contract for who someone is and what they may do — identity proved with current evidence, access decided with named permissions, every grant bounded, dated and revocable. |
 | `public-and-private` | Public and Private | 2.0.0 | canonical | A repository that is public now or later is held to the public standard today, and canary tests — not intentions — enforce that boundary. |
-| `secrets-and-data` | Secrets and Data | 2.0.0 | canonical | Secret values live only in secret storage, every record carries a class that decides where it may appear, and both are enforced by structure and tests, not by memory. |
+| `secrets-and-data` | Secrets and Data | 2.1.0 | canonical | Secret values live only in secret storage, every record carries a class that decides where it may appear, and both are enforced by structure and tests, not by memory. |
 
 ## Old names
 

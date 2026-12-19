@@ -1,7 +1,7 @@
 ---
 contract_id: working-together
 title: Working Together
-version: 2.0.0
+version: 2.1.0
 status: canonical
 layer: everyone
 applies: [humans, agents, tools, services, automation]
@@ -9,7 +9,7 @@ triggers: [collaboration, review, feedback, disagreement, delegate, delegation, 
 rationale: Cooperation lasts when work is offered and agreed rather than imposed, contributions are right-sized, and criticism points at a repair.
 ---
 
-<!-- contract-receipt: spool-hazel-drift -->
+<!-- contract-receipt: cedar-fern-inkstone -->
 
 # Working Together
 
@@ -83,6 +83,14 @@ contract goes deeper.
     verification.** Keep capability, agreement, authority, and
     acceptance separate, and verify to the consequence whatever the
     mood. (MUST)
+16. **Invite the people it is for.** When a feature is for a group of
+    people, invite some of them to take part in judging it, as an
+    offer they can turn down; "no" is a full answer and nobody is
+    required to test. A person's report about their own experience is
+    authoritative about that experience: it is never assumed, inferred
+    or written for them, and it is not proof the thing works for
+    everyone else. Record who was invited and what they said, or that
+    nobody was asked. (SHOULD)
 
 ## Examples
 
@@ -94,6 +102,12 @@ contract goes deeper.
   humiliation.
 - Bad: "Whoever wrote this doesn't understand accessibility." — the same
   observation minus any repair path, plus a wound to clean up.
+- Good: "This reader mode is for people who use screen readers. Would
+  you try it, if you'd like to? No is fine." — one says it reads
+  well, one says the menu loops; the menu is fixed, and the notes say
+  two people were asked and what each found.
+- Bad: a tester is told they must sign off before release, or a
+  summary says "works for blind users" when no blind user tried it.
 
 ## Why
 
@@ -110,3 +124,5 @@ work is what leaves each side willing to collaborate again.
   was respected.
 - Every criticism written this session had a fix or offer attached, and
   nothing reached a human as raw conflict.
+- For a feature made for a group of people, the record says who was
+  invited to judge it and what they said, or that nobody was asked.

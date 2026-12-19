@@ -1,15 +1,23 @@
 {
   "schema": "play-nice/lock-v1",
   "generated_from": {
-    "contract_count": 41
+    "contract_count": 43
   },
   "contracts": [
     {
       "id": "accessibility",
-      "version": "2.0.2",
+      "version": "2.1.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "a8c9bdcba0e90f6dbf78b2b22693441771d826f0fff370b516fcf7c8e9c6a351",
-      "receipt": "slate-porch-kestrel",
+      "sha256": "e05eb19ba939dd643deef3a76f9d505da9daf32fef15d680215e066789fd2bef",
+      "receipt": "gable-fable-sail",
+      "status": "canonical"
+    },
+    {
+      "id": "affordability",
+      "version": "1.0.0",
+      "path": "contracts/people/AFFORDABILITY.md",
+      "sha256": "0276e5791e341425594d414a3979428c10cdecdb3dc0f3f9bcfd11527a89feec",
+      "receipt": "prairie-fern-quay",
       "status": "canonical"
     },
     {
@@ -246,10 +254,10 @@
     },
     {
       "id": "secrets-and-data",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/access/SECRETS_AND_DATA.md",
-      "sha256": "b472e81dbabd5ea56ff5cc2d15c00aeff14dbd5d638d91b588874ce2d6268950",
-      "receipt": "quiet-cedar-satchel",
+      "sha256": "c9be0dd590890e92459f61af6450f8ceeb790c0f2c86a17e47966c59140799bd",
+      "receipt": "timber-bramble-gatehouse",
       "status": "canonical"
     },
     {
@@ -269,6 +277,14 @@
       "status": "canonical"
     },
     {
+      "id": "speed-budget",
+      "version": "1.0.0",
+      "path": "contracts/surfaces/SPEED_BUDGET.md",
+      "sha256": "aaaf3e4e4fd9a17638ab6c2ae102e2af8a192fef1c2eac8b3c95385092c1bb8c",
+      "receipt": "bramble-river-jetty",
+      "status": "canonical"
+    },
+    {
       "id": "status-and-state",
       "version": "2.1.0",
       "path": "contracts/everyone/STATUS_AND_STATE.md",
@@ -278,10 +294,10 @@
     },
     {
       "id": "testing-and-evidence",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/work/TESTING_AND_EVIDENCE.md",
-      "sha256": "e89937b8a5cbe5a652460598bb1872d762ff2fa927d4c37544353e39cd09a95a",
-      "receipt": "hearth-anvil-tamarack",
+      "sha256": "db0c9d64b1703d866872512a58f11dfeed2c9631bc4b9398f31d8530b93166ee",
+      "receipt": "fable-clover-sable",
       "status": "canonical"
     },
     {
@@ -326,10 +342,10 @@
     },
     {
       "id": "working-together",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "path": "contracts/everyone/WORKING_TOGETHER.md",
-      "sha256": "b41ed162bf835ac6519ddf2ebc3858d9030851a9eb00aa94d4d928d935abe8c7",
-      "receipt": "spool-hazel-drift",
+      "sha256": "2246df8f6fa29f001d399372ad662b52f27e8037cec2c7be2b8ba1f9f022b52d",
+      "receipt": "cedar-fern-inkstone",
       "status": "canonical"
     }
   ]
