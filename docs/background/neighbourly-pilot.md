@@ -1,8 +1,9 @@
 # Neighbourly pilot: one site and one game
 
-> Status: DRAFT proposal, 2026-12-19, for the owner's review. It adds no rule and starts nothing until she picks.
-> It tries the three draft changes in [NEIGHBOURLY.md](../NEIGHBOURLY.md) (speed budget, screen shapes and input,
-> affordability) on real releases before anyone proposes them for the floor.
+> Status: DRAFT proposal, 2026-12-19. The site and game are DECIDED (owner, 2026-12-19); the rest is for the
+> owner's review. It adds no rule and starts nothing on its own. It tries the three draft changes in
+> [NEIGHBOURLY.md](../NEIGHBOURLY.md) (speed budget, screen shapes and input, affordability) on real releases
+> before anyone proposes them for the floor.
 
 ## The question
 
@@ -10,17 +11,23 @@ Do the three draft rules catch real problems, at a cost worth paying? One releas
 show it. Nothing here is a new report: the pilot adds three rows to the offer receipt each release already gets
 (uat-harness `docs/offer-receipt.md`).
 
-## The picks (recommended first)
+## The picks
+
+**DECIDED (owner, 2026-12-19): the portfolio front door and Spool.** Her answer on the decision card at 11:01 CST
+(Project Home decision 845) was "Portfolio front door + Spool", the recommended option. Alternatives not chosen:
+
+- Project Home and Epoch, the other option on the same card.
+- The story reader and Honeycomb, suggested by a reviewer.
 
 **Site: the portfolio front door** (`portfolio`, branch `dev` at `5154d7bf`).
 - Why: it is public, so strangers arrive on phones and data plans nobody here chose.
 - Already measured: a page-weight budget in CI (`door/budgets.json`: the front page's first view 300,000 bytes and
   whole page 450,000 bytes, uncompressed, fonts counted; `scripts/page_weight.py --check` in site-smoke), and axe
-  for WCAG 2.2 A and AA at desktop and phone size (`tests/a11y.mjs`).
+  for WCAG 2.2 A and AA at desktop and phone size (`tests/a11y.mjs`), a proxy, not a conformance check.
 - Not measured yet: speed on a named slow device; safe areas and orientation (only the comics player's CSS
   mentions them).
-- Other choice: Project Home. It is used every day, but it is private and on the home network, so the
-  affordability rule would test less there.
+- Why not Project Home: it is used every day, but it is private and on the home network, so the affordability
+  rule would test less there.
 
 **Game: Spool** (`felt-rpg`, `play/spool-first-block/`, main at `0946957`).
 - Why: it already plays on a phone, a laptop and a 65-inch TV.
@@ -29,7 +36,7 @@ show it. Nothing here is a new report: the pilot adds three rows to the offer re
   orientation are handled in `viewport.js` and covered by `test/viewport.test.mjs`.
 - Not measured yet: the TV and tablet sizes are reported, never gated, and the city world is reported only ("its
   gate is the owner's to set", line 51).
-- Other choice: Epoch. It is public, but it has fewer checks to build on.
+- Why not Epoch: it is public, but it has fewer checks to build on.
 
 ## Where they stand today
 
@@ -45,10 +52,13 @@ not confirmed bugs: many are in `archive/` or in tests. Sorting them is part of 
 
 1. Sort the `playnice check` flags into real and not real, and fix only what the release touches.
 2. Run the checks that already exist (page weight and axe; `bench.mjs` on the igpu and desktop tiers).
-3. Add three rows to the release's offer receipt, one per draft rule. Each row says PASS, FAIL, UNKNOWN or
-   NOT RUN (with a reason), names the check that produced it, and says whether it came from a machine (a proxy) or
-   from a person who used it. A slowed-down desktop is a proxy, never "an old phone".
-4. Nobody is asked to test. If a player or visitor tells us something, it goes in the receipt as their report.
+3. Add three rows to the release's offer receipt, one per draft rule. Each row says PASS, FAIL, UNKNOWN,
+   NOT RUN or NOT APPLICABLE (the last two with a reason) and names the check that produced it. Machine results,
+   person checks and reports from players or visitors go in separate fields; none counts as another. A
+   slowed-down desktop is a proxy, never "an old phone".
+4. The owner is not asked to test, and neither is any player or visitor. The human checks the draft rules name
+   need a person with the device in hand, and any helper can do them; if nobody does, the row says NOT RUN. If a
+   player or visitor tells us something, it goes in the receipt as their report, about their own experience.
 
 ## How we know it worked
 
@@ -65,6 +75,5 @@ review. Contract files are code-owned, so a merge waits for the owner's tap.
 
 ## Needs the owner
 
-- Pick the site and the game (or swap either).
 - Any merge of the draft contracts.
 - The portfolio's deploy stays her tap, as now. The pilot deploys nothing of its own.
