@@ -41,7 +41,9 @@ show it. Nothing here is a new report: the pilot adds three rows to the offer re
 ## Where they stand today
 
 `playnice check .` on 2026-12-19 (run with `tools/playnice/playnice` from this repo). These are the tool's flags,
-not confirmed bugs: many are in `archive/` or in tests. Sorting them is part of the pilot.
+not confirmed bugs: many are in `archive/` or in tests. Sorting them is part of the pilot. The commits, paths,
+counts and budgets for portfolio, felt-rpg and uat-harness are copied from those repositories and cannot be
+checked from this one: re-run each named command at the commit named before recording any receipt row.
 
 | Repo at commit | State | Flags |
 |---|---|---|
@@ -51,7 +53,10 @@ not confirmed bugs: many are in `archive/` or in tests. Sorting them is part of 
 ## What the pilot does, per release
 
 1. Sort the `playnice check` flags into real and not real, and fix only what the release touches.
-2. Run the checks that already exist (page weight and axe; `bench.mjs` on the igpu and desktop tiers).
+2. Run the checks that already exist (page weight and axe; `bench.mjs` on the igpu and desktop tiers). These are
+   not the draft rules' budgets: `door/budgets.json` counts page weight uncompressed, and neither it nor
+   `bench.mjs` is in `.project/budgets.json`. Record them as extra proxies, and leave the affordability rule 3 and
+   speed rule 1 rows UNKNOWN or NOT RUN until measured as those rules define.
 3. Add three rows to the release's offer receipt, one per draft rule. Each row says PASS, FAIL, UNKNOWN,
    NOT RUN or NOT APPLICABLE (the last two with a reason) and names the check that produced it. Machine results,
    person checks and reports from players or visitors go in separate fields; none counts as another. A

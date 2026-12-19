@@ -364,9 +364,9 @@ drafted, not yet adopted.
 | Headings in order, landmarks, skip link (5) | 1.3.1 Info and Relationships (A); 2.4.1 Bypass Blocks (A) | Stricter: no heading level skipped | Machine: the axe-class scan, for part of it. |
 | Real names and labels (6) | 4.1.2 Name, Role, Value (A); 3.3.2 Labels or Instructions (A) | Same aim; native controls preferred | Machine: the axe-class scan, for part of it. |
 | Errors explain (7) | 3.3.1 Error Identification (A); 3.3.3 Error Suggestion (AA) | Wider: also says what still works | None named yet. |
-| 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px and zoomed. Person: real-browser zoom, a human check ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). |
+| 200% zoom with reflow, nothing clipped (8 to 10) | 1.4.4 Resize Text (AA); 1.4.10 Reflow (AA): 320 CSS px | Rule 8 gates 200% zoom on web UIs; 1.4.10's 320 CSS px width is in rule 18's test | Machine: rule 18's browser test at 320 CSS px wide, and at a wide 16:9 viewport with room view or 200% zoom on. Person: real-browser zoom, a human check ([testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)). |
 | Contrast and forced colours (11) | 1.4.3 Contrast (Minimum) (AA); 1.4.11 Non-text Contrast (AA) | No ratio set: "a comfortable band, not just the minimum"; forced colours is a system mode, with no criterion named here | Machine: the axe-class scan reads text contrast. Nothing checks the band. |
-| No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run. Person: "switch-hands check". |
+| No fine-motor demands; every gesture and drag has a tap (13, 19) | 2.5.1 Pointer Gestures (A); 2.5.7 Dragging Movements (AA) | Wider: also hover and double-click | Machine: rule 19's three-way run (partly covers rule 13; no check named for rule 13). Person: "switch-hands check" (rule 19). |
 | Any way up (16) | 1.3.4 Orientation (AA) | Same aim, with the reason beside any lock | Machine: rule 16's browser test and source search. Person: "turn-it test". |
 | Touch, pointer and keyboard, switching partway (19) | 2.5.6 Concurrent Input Mechanisms (AAA) | Aims at an AAA criterion | Machine: rule 19's three-way run. Person: "switch-hands check". |
 | No flashing (sensory 1) | 2.3.1 Three Flashes or Below Threshold (A) | Stricter: no flashing at all, not a threshold | None named yet. |
@@ -396,7 +396,8 @@ a required provider written down
 ([capabilities, not vendors 8](../contracts/integration/CAPABILITIES_NOT_VENDORS.md#rules)),
 and a change that truly can't be undone, said and justified first
 ([recovery and history 3](../contracts/everyone/RECOVERY_AND_HISTORY.md#rules)).
-Write each one down with the reason, an owner and a date to look again. No
+Write each one down with the reason; where practical, also note an owner and a
+date to look again (advice: no rule asks for those two yet). No
 exception breaks a layer above it, and the floor is the top
 ([themes 1](../contracts/people/THEMES_AND_PERSONALIZATION.md#rules) "One authority
 stack"); no preference can lower it
@@ -410,7 +411,7 @@ stack"); no preference can lower it
 ## The Right of Peaceful Refactoring
 
 Anyone may offer to make working code simpler or faster without changing what it
-does. They show it still does the same thing, measured against its own noise, and
+does. They show it still does the same thing, and
 the change goes through the usual review: knowing how is not permission
 ([floor 5](../contracts/everyone/FLOOR.md#rules)).
 
