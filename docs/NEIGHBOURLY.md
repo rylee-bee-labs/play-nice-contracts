@@ -14,7 +14,7 @@
 > Unnecessarily charming. Surprisingly rigorous.
 
 > **Status: DRAFT for the owner's review, 2026-12-19. Working title. Not canon.**
-> This page adds no rules. Each article says why, in a sentence, and then points at
+> This page adds no rules. Each article says why, in plain words, and then points at
 > the numbered rules that already do the work. Where a rule is missing, it says so,
 > and points at a draft change beside this page where one exists. If this page and a
 > contract ever disagree,
@@ -46,6 +46,9 @@ written by Sins Invalid and first posted on 17 September 2015.¹
 - **Held by** lists the rules that already enforce it.
 - **Gap** names a missing rule and, where one exists, the draft change that would
   add it.
+- **Gap, not drafted** means no draft rule exists yet.
+- **WCAG** points at the criterion-by-criterion table; we claim no conformance.
+- *(new)* marks an article added in this draft.
 
 </div>
 
@@ -73,7 +76,8 @@ success criterion each rule aims at and how each is checked.
 
 ### II. The People Demand Performant Rendering
 
-**Means:** it is fast enough on the devices people actually own, not only on ours.
+**Means:** it keeps up while you use it (taps answer, scrolling and motion stay
+smooth) on the devices people actually own, not only on ours.
 
 **Held by:** nothing yet.
 
@@ -106,7 +110,7 @@ are written down where the next person will look.
 **Held by:** [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 8 to 10
 (zoom, wrap, no page-level sideways scroll).
 
-**Gap:** *Device inclusion*: orientation is not locked unless it must be, safe areas
+**Gap:** *Screen shapes and input*: orientation is not locked unless it must be, safe areas
 are respected, and touch, pointer and keyboard all work. Drafted as
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules) rules 16 "Any way up",
 17 "Safe areas respected", 18 "Phone to TV" and 19 "Touch, pointer and keyboard".
@@ -294,12 +298,12 @@ in judging it.
 </div>
 
 Nobody is required to test: asking is an invitation, and "no" is a full answer.
-That includes the project owner. The human checks the contracts name can be done
-by any helper with the device in hand (machine notes of
+That includes the project owner. The human checks named in the contracts can be
+done by any helper with the device in hand; the machine notes of
 [accessibility](../contracts/people/ACCESSIBILITY.md#machine-notes),
 [affordability](../contracts/people/AFFORDABILITY.md#machine-notes) and
-[speed budget](../contracts/surfaces/SPEED_BUDGET.md#machine-notes)), and a check
-nobody ran is recorded as not run. One gate is stricter:
+[speed budget](../contracts/surfaces/SPEED_BUDGET.md#machine-notes) list them, and a
+check nobody ran is recorded as not run. One gate is stricter:
 [accessibility 8](../contracts/people/ACCESSIBILITY.md#rules) makes the
 real-browser 200% zoom check a release gate for web UIs, and
 [testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules) says a
@@ -358,7 +362,7 @@ drafted, not yet adopted.
 
 | Our target | WCAG 2.2 criterion (level) | Ours against it | How it is checked |
 |---|---|---|---|
-| Keyboard alone, no traps, Escape closes (1, 14) | 2.1.1 Keyboard (A); 2.1.2 No Keyboard Trap (A) | Same aim, plus Escape and focus return | Machine: keyboard-only run of the main flow (rule 19). Done when a keyboard-only walkthrough of the main flows has no dead ends; who walks it is not named. |
+| Keyboard alone, no traps, Escape closes (1, 14) | 2.1.1 Keyboard (A); 2.1.2 No Keyboard Trap (A) | Same aim, plus Escape and focus return | Machine: the keyboard-only pass of rule 19's three-way run. Person: done when a keyboard-only walkthrough of the main flows has no dead ends; who walks it is not named. |
 | Focus visible, in reading order (2) | 2.4.7 Focus Visible (AA); 2.4.3 Focus Order (A) | Same aim | Person: the "sofa check" looks for focus on a TV (rule 18). No machine check named. |
 | Targets at least 44×44 CSS px (3) | 2.5.8 Target Size (Minimum) (AA): 24×24 CSS px | Stricter: the size of 2.5.5 (AAA), without its exceptions | None named yet. |
 | Meaning in words, not colour, icon or position alone (4) | 1.4.1 Use of Color (A); 1.3.3 Sensory Characteristics (A) | Wider: also glow and expression | Done when every status reads as text; who checks is not named. |
