@@ -131,8 +131,9 @@ into the default they serve everyone at once; bolted on later as a separate
 - Automated scans are proxies; the real-browser zoom/reflow check stays a
   release gate for web UIs.
 - Rule 3's 44×44 CSS px is stricter than WCAG 2.2 SC 2.5.8 (24×24 CSS px,
-  level AA) and matches SC 2.5.5 (level AAA). It stays 44; a lower outside
-  minimum never lowers it.
+  level AA). It uses the size of SC 2.5.5 (level AAA) without that
+  criterion's exceptions. It stays 44; a lower outside minimum never
+  lowers it.
 - Record a result as "checked against SC 1.3.4 on 2026-12-19", never as a
   conformance claim. Machine-checked and person-checked results are
   recorded apart.
