@@ -124,7 +124,7 @@ file):
   on a proxy is a single sample, not that percentile: report it as lab.
 
 Checks, one cheap automated check and one human check per rule. Human
-checks need a person with the reference device in hand; any helper can do
+checks need a person, and some need the reference device in hand; any helper can do
 them, and this contract never requires the project owner to.
 
 | Rule | Automated check | Human check |

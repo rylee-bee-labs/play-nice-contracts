@@ -8,7 +8,7 @@
       "id": "accessibility",
       "version": "2.1.0",
       "path": "contracts/people/ACCESSIBILITY.md",
-      "sha256": "e05eb19ba939dd643deef3a76f9d505da9daf32fef15d680215e066789fd2bef",
+      "sha256": "9c490e3497cd3936a85d27ec5144045c2cd837b1632a770a9e87ff427f35b548",
       "receipt": "gable-fable-sail",
       "status": "canonical"
     },
@@ -16,7 +16,7 @@
       "id": "affordability",
       "version": "1.0.0",
       "path": "contracts/people/AFFORDABILITY.md",
-      "sha256": "0276e5791e341425594d414a3979428c10cdecdb3dc0f3f9bcfd11527a89feec",
+      "sha256": "e89f9601ccc2e5fbb840de4f6479bae254f773f195d2f0eccdc766d2f2347801",
       "receipt": "prairie-fern-quay",
       "status": "canonical"
     },
@@ -280,7 +280,7 @@
       "id": "speed-budget",
       "version": "1.0.0",
       "path": "contracts/surfaces/SPEED_BUDGET.md",
-      "sha256": "aaaf3e4e4fd9a17638ab6c2ae102e2af8a192fef1c2eac8b3c95385092c1bb8c",
+      "sha256": "38bd963e27423c244fb1ef35bff6cdf27513e27b173a92f83096f6c3fe15b18c",
       "receipt": "bramble-river-jetty",
       "status": "canonical"
     },
