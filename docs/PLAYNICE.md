@@ -48,7 +48,7 @@ Options (all three commands, unless the row says `work`):
 | `--no-github` | Never call `gh`: no PR or issue is read or changed. |
 | `--no-launch` | `work` only. Stop after the permit and the handoff; do not launch the agent. |
 | `--agent <command>` | `work` only. Overrides `agent.command` from the config. |
-| `--json` | One JSON object on stdout, in place of the human text. |
+| `--json` | One JSON object on stdout, in place of the human text. When `work` launches the agent, a `launching agent:` line and the agent's own output come first on stdout. |
 
 ### `work <task>`
 
@@ -145,8 +145,9 @@ grant in the config:
   GitHub gives one) `CLEAN` or `UNSTABLE`, no failing or pending check, and no review
   still required.
 - **Issues are closed** when a merged PR says it closes, fixes or resolves them.
-- **Merged branches are pruned**, local and remote: only a branch already in the default
-  branch, never one with an open PR.
+- **Merged branches are pruned**, local and remote: only when your local copy of the branch is
+  already in the default branch, never one with an open PR. The remote copy is not checked, so
+  commits pushed there from another checkout are deleted with it.
 
 `reconcile` never moves the contract pin. `work` does that, in step 1.
 
@@ -183,7 +184,9 @@ files, branches, worktrees, and open PRs and issues; anything it cannot classify
 | `3` | Agent failed (its work is preserved; no post-work reconcile ran). |
 | `4` | `reconcile` stayed read-only: no ACTIVE permit, or a stale commitment. |
 
-`WAITING_FOR_HELP`, `BLOCKED` and review-required are reported in `NEXT:`, not in the exit code.
+None of `WAITING_FOR_HELP`, `BLOCKED` or review-required changes the exit code. `NEXT:` names
+`BLOCKED` carryover, and a PR waiting for review or CI when `merge_ready_pull_requests` is on.
+Any other `WAITING_FOR_HELP` item shows only in the carryover list, so read that list too.
 
 ## Configuration
 
