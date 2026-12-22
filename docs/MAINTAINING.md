@@ -12,7 +12,9 @@
    your handoff and check it with `playnice verify "<line>"`
    ([contract-proof](../contracts/work/CONTRACT_PROOF.md)). The old
    attest/commit gate is retired for new work; see [Legacy](#legacy-the-attestcommit-gate).
-2. **Branch, pull request, Rylee approves.** Never push to `main`.
+2. **Branch, then pull request.** Files listed in `.github/CODEOWNERS` need
+   Rylee's approval; everything else merges on green CI plus an independent
+   review. Never push to `main`.
 3. **Done means `./tools/check.sh` prints `CHECK: PASS`.** It runs what CI
    runs. Cloud sessions install the test tools through the SessionStart hook;
    elsewhere, first: `pip install pytest pytest-xdist pyyaml`.
@@ -175,7 +177,8 @@ governance body: contract changes are proposals that Rylee reviews.
   `*@*.invalid` author and committer emails may enter history; the CI
   identity guard fails on anything else. GitHub's own merge commits
   (committer `noreply@github.com`) are exempt.
-- **Merging.** Merge only after Rylee's explicit approval in the task. Her
+- **Merging.** Files listed in `.github/CODEOWNERS` need Rylee's approval;
+  everything else merges on green CI plus an independent review. Her
   token cannot approve its own PR, so an admin merge *with that approval*
   is the sanctioned path; say so in the PR. Never use admin bypass she did
   not grant for that change, and never to push `main` directly.

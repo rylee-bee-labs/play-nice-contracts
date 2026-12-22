@@ -23,7 +23,9 @@ or changed rules in four others. `CHANGELOG.md` lists it under the hand-written
 
 - Read `AGENTS.md`, then `docs/MAINTAINING.md` → "Start here" (proof line,
   change flow, the recipe for changing a contract).
-- Branch, pull request, Rylee approves. Never push `main`.
+- Branch, then pull request. Files listed in `.github/CODEOWNERS` need Rylee's
+  approval; everything else merges on green CI plus an independent review.
+  Never push `main`.
 
 ## Verify
 
