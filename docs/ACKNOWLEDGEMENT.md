@@ -12,8 +12,8 @@ not a contract, not an endorsement, and not certification.
 
 Play Nice is built on the principle that **interoperability should
 not force sameness**. A trail back home is a fingerprint, not a
-chain. If Play Nice helped your project — by shaping its design,
-influencing a contract, or informing how participants collaborate —
+chain. If Play Nice helped your project (by shaping its design,
+influencing a contract, or informing how participants collaborate),
 we'd love to know. If it didn't help, we'd also love to know that.
 
 ## How to acknowledge
@@ -45,10 +45,10 @@ Play Nice contracts.
 
 - This is a **downstream project claim**, not certification by the
   Play Nice project.
-- Encourage identifying, where useful: which Play Nice revision
-  or version your implementation targets; which specific contracts
-  you implement; any attestation or evidence you produce (tests,
-  recorded runs, conformance suites).
+- Where it's useful, say which Play Nice revision or version your
+  implementation targets, which specific contracts you implement,
+  and any attestation or evidence you produce (tests, recorded
+  runs, conformance suites).
 - The Play Nice project does not currently run a verification
   program. Do not present an `IMPLEMENTS` acknowledgement as if it
   were certified, audited, or endorsed.

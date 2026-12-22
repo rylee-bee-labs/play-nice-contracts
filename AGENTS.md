@@ -13,7 +13,7 @@ in `tools/` that check them. Public repo.
 
 ## Verify
 
-Work here is done when this passes (it runs what CI runs, and prints `CHECK: PASS`):
+Work here is done when this passes (it runs CI's library checks, and prints `CHECK: PASS`):
 
 ```bash
 ./tools/check.sh

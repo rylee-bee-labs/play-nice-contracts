@@ -141,7 +141,8 @@ sessions.
   points to them.
 - **ci-harness**: `.github/workflows/secret-scan.yml` calls the estate's
   reusable secret scan (gitleaks) from `rylee-bee-labs/ci-harness`, pinned
-  to a commit SHA. Dependabot proposes updates to the pin.
+  to a commit SHA. The estate's re-pin bot opens the PRs that move the pin;
+  `.github/dependabot.yml` tells Dependabot to leave it alone.
 - **pin-sync** (`tools/pin-sync/`): a script plus a systemd user timer for
   Rylee's machine. When `main` moves, it opens a pin-update PR in each
   adopting repo. See [its README](../tools/pin-sync/README.md).
@@ -212,14 +213,16 @@ tests and dependency bumps are not listed; they merge on green CI plus an indepe
 
 ## Running the tools and tests
 
-`contractctl` and `playnice` are files, not installed commands. Run
-`./tools/contractctl/contractctl` (or `python3 tools/contractctl/contractctl.py`);
-the same goes for `./tools/playnice/playnice`. There is no installer by
-design. `contractctl --help` lists its commands in groups: everyday,
+In this repo, `contractctl` and `playnice` are files you run from the
+checkout: `./tools/contractctl/contractctl` (or
+`python3 tools/contractctl/contractctl.py`), and the same for
+`./tools/playnice/playnice`. `contractctl` has no installer, by design.
+`playnice` can also be installed with uv or pipx
+([README](../README.md#get-the-command-one-time)). `contractctl --help` lists its commands in groups: everyday,
 adopters, and the legacy gate.
 
 ```bash
-./tools/check.sh                      # everything CI runs
+./tools/check.sh                      # CI's library checks (not gitleaks or the test install)
 python3 -m pytest tests/ -q -n auto   # tests only; -n auto (pytest-xdist) is optional
 # the same, without touching the system Python:
 uv run --python 3.12 --with pytest,pyyaml,pytest-xdist python3 -m pytest tests/ -q -n auto
@@ -258,21 +261,31 @@ changes those, and a library release just collects what has landed.
 
 ## CI and branch protection
 
-`.github/workflows/ci.yml` runs on every push and PR. The `library` job runs
-once per Python version (3.10 to 3.12): commit identity guard, workflow
-YAML check, `contractctl validate`, `tools/check-generated.sh`, the full
-suite, `contractctl scan`, and `playnice check .`. A gate job, also named
-**`library`**, passes only when every run passed; branch protection
-requires that name. `.github/workflows/secret-scan.yml` runs gitleaks
-through ci-harness. `.github/workflows/release.yml` publishes a release
-when `VERSION` changes on `main` (see Releasing). `.github/workflows/health.yml`
-runs `./tools/check.sh` on `main` every Monday: on failure it opens (or
-comments on) one issue labelled `health-check`, and closes it once the gate
-passes again; when everything passes it says nothing.
+| Workflow in `.github/workflows/` | When | What |
+|---|---|---|
+| `ci.yml` | every PR, and every push to `main` | the library checks, below |
+| `secret-scan.yml` | every push and PR | gitleaks, through ci-harness |
+| `release.yml` | `VERSION` changes on `main` | publishes a release (see Releasing) |
+| `health.yml` | every Monday | runs `./tools/check.sh` on `main` |
+| `site.yml` | every push to `main`, and weekly | the website (see above) |
 
-`main` protection requires a PR, one approving review (stale reviews
-dismissed), the `library` check and an up-to-date branch, and forbids
-force pushes and deletion. Check it live before relying on it:
+In `ci.yml`, the `library` job runs once per Python version (3.10 to 3.12):
+commit identity guard, workflow YAML check, `contractctl validate`,
+`tools/check-generated.sh`, the full suite, a test install of the `playnice`
+command, `contractctl scan`, and `playnice check .`. A gate job, also named
+**`library`**, passes only when every run passed; branch protection
+requires that name.
+
+When `health.yml` fails, it opens (or comments on) one issue labelled
+`health-check`, and closes it once the gate passes again. When everything
+passes it says nothing.
+
+`main` protection, read on 2026-12-22, requires a PR and a code owner's
+review of the files in `.github/CODEOWNERS`, and sets no other approval
+count (stale reviews are dismissed). It requires the `library` check, each
+`library` run by Python version, and `gitleaks / gitleaks`. It does not
+require an up-to-date branch. It applies to admins too, and forbids force
+pushes and deletion. Check it live before relying on it:
 `gh api repos/rylee-bee-labs/play-nice-contracts/branches/main/protection`.
 
 ## This repo adopts itself
@@ -297,10 +310,11 @@ on `main`. A test keeps the committed `playnice-badge.svg` equal to
 
 `playnice work` runs a unit of agent work end to end for orchestrators:
 freshness, carryover, the legacy gate (below), a work permit, the agent,
-then verify and handoff. It treats the commands in AGENTS.md's `## Verify`
+then reconcile and handoff. It treats the commands in AGENTS.md's `## Verify`
 section as the definition of done. Exit codes: `0` ok · `1` empty task or
 unexpected internal error · `2` fail closed, or a command-line usage error
-(argparse) · `3` agent failed · `4` needs help. Full reference:
+(argparse) · `3` agent failed · `4` `playnice reconcile` stayed read-only (no
+active permit, or a stale one). Full reference:
 [PLAYNICE.md](PLAYNICE.md).
 
 ## Legacy: the attest/commit gate
