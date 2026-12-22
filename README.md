@@ -128,8 +128,10 @@ floor together. The installed package's version is the library version.
 
 ## Is the library healthy?
 
-`./tools/check.sh` runs everything CI runs, including `playnice check .` on
-the library itself. The badge above is that check's result.
+`./tools/check.sh` runs the same library checks as CI, including
+`playnice check .` on the library itself, which is the result the badge above
+shows. CI also scans for secrets with gitleaks and test-installs the
+`playnice` command.
 
 ## Where to read more
 
