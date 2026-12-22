@@ -28,18 +28,18 @@ name the floor's. `playnice --version` prints the tool, library and floor.
 
 ## The proof line
 
-Agents put one line at the top of their handoff —
-`Play-Nice floor <version> · receipt <word> · read <contract ids>` — and check
+Agents put one line at the top of their handoff:
+`Play-Nice floor <version> · receipt <word> · read <contract ids>`. They check
 it with `playnice verify`, which prints `CURRENT` (exit 0), `OUT OF DATE`
 (exit 1) or `INVALID` (exit 2). The receipt word is in the floor's source.
 `playnice rules "<task>"` lists the contract ids that apply.
 
 ## The bee badge
 
-`playnice check` writes a badge — **plays nice**, **behind** (a newer version is
-out), or **fix needed**. When `playnice start` can write the CI workflow, the
+`playnice check --badge FILE` writes a badge: **plays nice**, **behind** (a newer
+version is out), or **fix needed**. When `playnice start` can write the CI workflow, the
 README badge links to that check's runs; otherwise it links to the library.
-A copied picture proves nothing. Run `check --badge playnice-badge.svg`
+A copied picture proves nothing. Run `playnice check --badge playnice-badge.svg`
 yourself to write the file and commit it.
 
 `playnice check` also takes a website: `playnice.py check https://example.org`

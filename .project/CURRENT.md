@@ -3,7 +3,7 @@
 > **Live state** (last commit, CI on main, open PRs, recent merges, missions): `lab enter` at session start, or `now-block --print .` from this repo. This file keeps only what a command cannot tell you.
 
 Notes below are hand-written: decisions in flight, why something is paused, what to read first.
-Last refreshed: 2026-12-14.
+Last refreshed: 2026-12-22.
 
 ## Direction
 
@@ -14,6 +14,11 @@ have shipped: v2.2.0 (2026-10-30) is the latest release, with pack cards (#100),
 the site (#102) and the uv/pipx launcher (#101). No 3.0.0 release exists yet
 (`gh release list`).
 
+Work merged since 2.2.0 waits for the next release: the floor is 1.1.0 (#111),
+and #120 and #121 added the `speed-budget` and `affordability` contracts and new
+or changed rules in four others. `CHANGELOG.md` lists it under the hand-written
+`## [Unreleased]`.
+
 ## Start here (cold session)
 
 - Read `AGENTS.md`, then `docs/MAINTAINING.md` → "Start here" (proof line,
@@ -22,7 +27,7 @@ the site (#102) and the uv/pipx launcher (#101). No 3.0.0 release exists yet
 
 ## Verify
 
-- `./tools/check.sh` must print `CHECK: PASS`; it runs what CI runs.
+- `./tools/check.sh` must print `CHECK: PASS`; it runs CI's library checks.
 - Cloud sessions get pytest, pytest-xdist and pyyaml from the SessionStart
   hook (`.claude/hooks/session-start.sh`); elsewhere, `pip install` them.
 

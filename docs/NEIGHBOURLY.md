@@ -15,8 +15,9 @@
 
 > **Status: DRAFT for the owner's review, 2026-12-19. Working title. Not canon.**
 > This page adds no rules. Each article says why, in plain words, and then points at
-> the numbered rules that already do the work. Where a rule is missing, it says so,
-> and points at a draft change beside this page where one exists. If this page and a
+> the numbered rules that already do the work. Where a rule was missing when this page
+> was drafted, it says so, and points at the rule that fills the gap now: every draft
+> named here landed on `main` on 2026-12-19 (#120 and #121). If this page and a
 > contract ever disagree,
 > the contract wins: this page is the heart view of the same truth
 > ([floor, rule 13](../contracts/everyone/FLOOR.md#rules)).
@@ -44,9 +45,9 @@ written by Sins Invalid and first posted on 17 September 2015.¹
 - **The heading** is the promise, in our own silly words.
 - **Means** is the promise in plain words.
 - **Held by** lists the rules that already enforce it.
-- **Gap** names a missing rule and, where one exists, the draft change that would
-  add it.
-- **Gap, not drafted** means no draft rule exists yet.
+- **Gap** names a rule that was missing when this page was drafted, and the rule
+  that fills it now.
+- **Gap, not drafted** means no rule exists yet.
 - **WCAG** points at the criterion-by-criterion table; we claim no conformance.
 - *(new)* marks an article added in this draft.
 
@@ -67,7 +68,7 @@ and 19).
 44×44 CSS px targets, meaning in words, 200% zoom with reflow, and "No accessibility mode".
 
 **Gap:** pictures without words, recorded media without captions, and no contrast
-number. Drafted as [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 20
+number. Filled by [accessibility](../contracts/people/ACCESSIBILITY.md#rules) 20
 "Pictures have words", 21 "Captions and descriptions" and 22 "Contrast at least
 the minimum".
 
@@ -84,11 +85,11 @@ success criterion each rule aims at and how each is checked.
 **Means:** it keeps up while you use it (taps answer, scrolling and motion stay
 smooth) on the devices people actually own, not only on ours.
 
-**Held by:** nothing yet.
+**Held by:** [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules).
 
 **Gap:** *Speed*: a recorded, measured budget for first useful view, input
 response and frame time, on a named device or a proxy labelled as a proxy.
-Drafted as a new contract, [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules).
+Filled by a new contract, [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules).
 
 </div>
 
@@ -116,7 +117,7 @@ are written down where the next person will look.
 (zoom, wrap, no page-level sideways scroll).
 
 **Gap:** *Screen shapes and input*: orientation is not locked unless it must be, safe areas
-are respected, and touch, pointer and keyboard all work. Drafted as
+are respected, and touch, pointer and keyboard all work. Filled by
 [accessibility](../contracts/people/ACCESSIBILITY.md#rules) rules 16 "Any way up",
 17 "Safe areas respected", 18 "Phone to TV" and 19 "Touch, pointer and keyboard".
 
@@ -150,11 +151,11 @@ is made.
 
 **Means:** something useful appears quickly, even on slow data and an older phone.
 
-**Held by:** nothing yet.
+**Held by:** [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules) and
+[affordability](../contracts/people/AFFORDABILITY.md#rules) 3 "Light on data".
 
 **Gap:** *Speed* (as II) and *Affordability* (a page-weight budget for slow or
-metered data). Drafted as [speed budget](../contracts/surfaces/SPEED_BUDGET.md#rules)
-and [affordability](../contracts/people/AFFORDABILITY.md#rules) 3 "Light on data".
+metered data). Filled by those two contracts.
 
 </div>
 
@@ -211,7 +212,7 @@ medication or symptom in shared material.
 and 16.
 
 **Gap:** collecting only what the core use needs, and asking before collecting
-anything more. Drafted as [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules)
+anything more. Filled by [secrets and data](../contracts/access/SECRETS_AND_DATA.md#rules)
 12 "Collect only what the core use needs".
 
 </div>
@@ -280,7 +281,7 @@ obligation" and 7; [themes](../contracts/people/THEMES_AND_PERSONALIZATION.md#ru
 [friendly site](../contracts/sites/FRIENDLY_SITE.md#rules) 10 "No dark patterns"
 (sites); [floor 14](../contracts/everyone/FLOOR.md#rules).
 
-**Gap:** *Affordability*, drafted as a new contract:
+**Gap:** *Affordability*, filled by a new contract:
 [affordability](../contracts/people/AFFORDABILITY.md#rules) 1 to 5. Its "Applies
 when" sets the scope above.
 
@@ -297,8 +298,8 @@ it is not proof that the thing works for everyone else.
 
 **Held by:** [floor 7](../contracts/everyone/FLOOR.md#rules);
 [truth and evidence](../contracts/everyone/TRUTH_AND_EVIDENCE.md#rules) 1 and 3.
-**Gap:** no rule yet invites the people a feature is for to take part in judging
-it. Drafted as [working together](../contracts/everyone/WORKING_TOGETHER.md#rules)
+**Gap:** no rule invited the people a feature is for to take part in judging
+it. Filled by [working together](../contracts/everyone/WORKING_TOGETHER.md#rules)
 16 "Invite the people it is for": an invitation, never a requirement.
 
 </div>
@@ -315,7 +316,7 @@ real-browser 200% zoom check a release gate for web UIs. A machine runs it, so
 no person has to: a browser test on the release build, recorded with the
 release, as the [accessibility machine notes](../contracts/people/ACCESSIBILITY.md#machine-notes)
 describe. [Testing and evidence 12](../contracts/work/TESTING_AND_EVIDENCE.md#rules)
-is drafted to say that run is the gate. A release that has not run it has not
+says that run is the gate. A release that has not run it has not
 passed that gate.
 
 <div markdown="1" style="break-inside: avoid">
@@ -474,7 +475,8 @@ Rule numbers and quoted rule titles were checked on 2026-12-19 against the
 contracts on the branch `draft/neighbourly-1219`: main at a96afbce plus the draft
 changes (speed budget, affordability, accessibility 16 to 19 and its zoom-gate
 note, secrets and data 12, working together 16, testing and evidence 12), and,
-on the stacked branch `draft/a11y-gaps-1219`, accessibility 20 to 22.
+on the stacked branch `draft/a11y-gaps-1219`, accessibility 20 to 22. Both branches
+merged to `main` the same day (#120 and #121).
 
 The articles are kept whole when printed from a renderer that keeps inline
 styles. GitHub strips them, so a print from GitHub may split an article across
