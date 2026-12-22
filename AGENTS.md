@@ -31,7 +31,8 @@ Needs `pip install pytest pytest-xdist pyyaml` (or `uv`).
 
 ## Change flow
 
-Branch, pull request, Rylee approves; never push to `main`. The recipe is in
+Branch, then pull request; never push to `main`. Files listed in `.github/CODEOWNERS` need Rylee's approval;
+everything else merges on green CI plus an independent review. The recipe is in
 [docs/MAINTAINING.md](docs/MAINTAINING.md#start-here).
 
 ## Ask Rylee

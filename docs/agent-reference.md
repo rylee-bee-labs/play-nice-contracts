@@ -49,9 +49,10 @@ reads its `/.well-known/play-nice.json` (see
 ## Changing the library (detail)
 
 Read [MAINTAINING.md](MAINTAINING.md#start-here) first: the proof
-line, the change flow (pull request, Rylee approves) and the recipe for
-changing a contract. Old contract names still work: see the "Old names" table
-in the [index](../CONTRACT_INDEX.md) and `aliases.json`.
+line, the change flow and the recipe for changing a contract. Files listed in
+`.github/CODEOWNERS` need Rylee's approval; everything else merges on green CI
+plus an independent review. Old contract names still work: see the "Old names"
+table in the [index](../CONTRACT_INDEX.md) and `aliases.json`.
 
 Character and world content from Project Worlds lives in other repositories
 under their own terms. Nothing here licenses it, and it must never be moved
