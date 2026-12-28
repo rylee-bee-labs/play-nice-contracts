@@ -1,10 +1,22 @@
 {
+  "attribution": {
+    "commit": ""
+  },
   "permissions": {
     "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Edit(.env)",
+      "Edit(.env.*)",
+      "Write(.env)",
+      "Write(.env.*)",
       "Read(.venv/**)",
       "Read(__pycache__/**)",
       "Read(.pytest_cache/**)",
-      "Read(**/data/content.db)"
+      "Edit(contracts.lock.json)",
+      "Write(contracts.lock.json)",
+      "Edit(playnice-badge.svg)",
+      "Write(playnice-badge.svg)"
     ]
   },
   "hooks": {
