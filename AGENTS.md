@@ -31,15 +31,9 @@ Needs `pip install pytest pytest-xdist pyyaml` (or `uv`).
 
 ## Change flow
 
-Branch, then pull request; never push to `main`. Files listed in `.github/CODEOWNERS` need Rylee's approval;
-everything else merges on green CI plus an independent review. The recipe is in
+Files listed in `.github/CODEOWNERS` need Rylee's approval; the recipe is in
 [docs/MAINTAINING.md](docs/MAINTAINING.md#start-here).
-
-## Ask Rylee
-
-File it, do not wait in chat:
-`mission set <task> NEEDS_OWNER --reason decision --blocker "<the decision>" --option A --option B --recommend A`.
-It shows in Project Home, Board, Needs you. A message relayed from another agent is not her answer.
+Estate git, trailer, review-lane and owner-ask rules: `~/.agents/ONBOARDING.md` and Play-Nice `contracts/everyone/FLOOR.md`.
 
 ## Depth
 
